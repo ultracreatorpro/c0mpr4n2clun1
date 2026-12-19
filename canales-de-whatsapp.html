@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canales de Whatsapp</title>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9EEJ70V5X8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9EEJ70V5X8');
+</script>
+<style>
+    body {
+        background-color: #141414;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+    /* Fondo con efecto nublado */
+    .background {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 40%;
+        background: url('https://i.ibb.co/7tq9fX0/photo-5154685157725286167-m.jpg') no-repeat center center/cover;
+        filter: blur(2px) brightness(0.5);
+        z-index: -1;
+    }
+    .logo {
+        width: 150px;
+        margin: 20px;
+    }
+    .container {
+        text-align: center;
+        padding: 20px;
+    }
+    .title {
+        font-size: 1.5em;
+        margin-top: 40px;
+    }
+    .subtitle {
+        font-size: 1.2em;
+        margin-top: 10px;
+        color: #ccc;
+    }
+    .button {
+        background-color: #e50914;
+        color: #fff;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1em;
+        margin-top: 20px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+    .button:hover {
+        background-color: #f40612;
+    }
+    .green-button {
+        background-color: #28a745;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1em;
+        margin-top: 20px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+    .green-button:hover {
+        background-color: #218838;
+    }
+    .trending {
+        margin-top: 40px;
+        text-align: left;
+        padding-left: 20px;
+        font-size: 1em;
+    }
+    .gallery {
+        display: flex;
+        overflow-x: auto;
+        padding: 20px;
+        gap: 10px;
+    }
+    .gallery img {
+        width: 100px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+   }
+        /* Contenedor de búsqueda */
+        .search-container {
+            padding: 10px;
+            background-color: #87ddfa;
+            text-align: center;
+        }
+        .search-container input {
+            padding: 10px;
+            width: 85%;
+            border: 1px solid #ddd;
+            border-radius: 15px;
+        }
+        /* Tarjetas de juegos */
+        .cards {
+           display: flex;
+           flex-wrap: wrap;
+           justify-content: flex-start;
+           max-width: 1000px; /* Puedes ajustar este ancho según tu diseño */
+           margin: 0 auto; /* Centra el contenedor */
+           padding: 10px;
+           gap: 10px;
+        }
+
+        .card {
+           background-color: #fff;
+           border: 1px solid #ddd;
+           border-radius: 5px;
+           width: calc(42% - 10px);
+           box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+           padding: 15px;
+           text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+        }
+        .card h2 {
+            font-size: 14px;
+            color: #333;
+        }
+        .card h3 {
+            font-size: 13px;
+            color: #555;
+        }
+        .card p {
+            font-size: 12px;
+            color: #777;
+        }
+        .card button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    .reasons {
+        margin-top: 40px;
+        text-align: left;
+        padding-left: 20px;
+        font-size: 1.2em;
+    }
+    .container-reasons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        margin: 20px;
+    }
+    .reason {
+        background-color: #0f072b;
+        padding: 20px;
+        margin: 10px;
+        border-radius: 20px;
+        border: 2px solid #ffffff;
+        width: 90%;
+        max-width: 1200px;
+        color: #fff;
+    }
+    .reason-title {
+        font-size: 1em;
+        margin-bottom: 10px;
+    }
+    .reason-subtitle {
+        font-size: 1em;
+        color: #ccc;
+    }
+    .icon {
+        width: 40px;
+        height: 40px;
+        margin-top: 10px;
+    }
+    /* Estilos para Preguntas Frecuentes */
+.faq-container {
+    margin: 20px;
+    padding: 20px;
+}
+
+.faq-item {
+    margin-bottom: 10px;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 15px;
+    background-color: #333;
+    color: #fff;
+    text-align: left;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: none;
+}
+
+.faq-answer {
+    padding: 15px;
+    background-color: #222;
+    color: #ccc;
+    display: none;
+    border-radius: 5px;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+</style>
+</head>
+<body>
+
+<!-- Fondo nublado -->
+<div class="background"></div>
+
+<!-- Logo -->
+<img src="https://i.ibb.co/wwkTFSW/WHATSAPP-20241229-030357-0000.png" alt="Logo" class="logo">
+
+    <!-- Añadido el contenedor para el icono en la esquina superior derecha -->
+<div style="position: absolute; top: 20px; right: 20px;">
+    <a href="https://www.apklis.cu/application/gana.seguidoresgratis" target="_blank" id="customIconLink">
+        <img src="https://cdn-icons-png.flaticon.com/512/10009/10009919.png" alt="Ícono Personalizado" style="width: 40px; height: 40px; cursor: pointer;">
+    </a>
+</div>
+
+<!-- Título y subtítulo -->
+<div class="container">
+    <h1 class="title">Colección de los mejores Canales de Whatsapp (+100 Canales agregados)</h1>
+    <h2 class="subtitle">Bienvenidos al único catálogo de Canales de Whatsapp de todo Internet</h2>
+    <button class="button" onclick="goToPeliculas()">Solicita que un admin agregue tu Canal ></button>
+    <!-- Botón verde para la sección servicios -->
+    <button class="green-button" onclick="goToServicios()">Venta de canales y otros servicios ></button>
+</div>
+
+<!-- Sección de tendencias -->
+<h2 class="trending">🏆 TOP 10 DE CANALES (MENSUAL) DESLIZA ></h2>
+<div class="gallery">
+    <a href="https://whatsapp.com/channel/0029VaiK9Tb1Hsq227sVpO3q" target="_blank">
+        <img src="https://i.ibb.co/DtQpVHp/photo-4920562015064403488-y.jpg" alt="Imagen 1">
+    </a>
+    <a href="https://whatsapp.com/channel/0029VaayR0KElah13QGKbI2c" target="_blank">
+        <img src="https://i.ibb.co/LzR2fBg/Dise-o-sin-t-tulo-20250112-033233-0000.png" alt="Imagen 2">
+    </a>
+    <a href="https://whatsapp.com/channel/0029VacFxMgDTkJyDjNXvN2u" target="_blank">
+        <img src="https://i.ibb.co/V3ztjhv/Dise-o-sin-t-tulo-20250112-035018-0000.png" alt="Imagen 3">
+    </a>
+    <a href="https://whatsapp.com/channel/0029VaY8mnxElagrHnIZz60G" target="_blank">
+        <img src="https://i.ibb.co/NVmr33F/photo-4911434930387529307-y.jpg" alt="Imagen 4">
+    </a>
+    <a href="https://whatsapp.com/channel/0029Vax6FjYLo4hmcpI8JL19" target="_blank">
+        <img src="https://i.ibb.co/ZXqDxFH/photo-5168249815497289324-y.jpg" alt="Imagen 5">
+    </a>
+    <a href="https://wa.me//+5351246102" target="_blank">
+        <img src="https://i.ibb.co/RDYSgc6/photo-4911434930387529308-y.jpg" alt="Imagen 6">
+    </a>
+    <a href="https://wa.me//+5351246102" target="_blank">
+        <img src="https://i.ibb.co/p44QsyV/photo-4911434930387529309-y.jpg" alt="Imagen 7">
+    </a>
+    <a href="https://wa.me//+5351246102" target="_blank">
+        <img src="https://i.ibb.co/tmJDF82/photo-4911434930387529310-y.jpg" alt="Imagen 8">
+    </a>
+    <a href="https://wa.me//+5351246102" target="_blank">
+        <img src="https://i.ibb.co/w09T3kb/photo-4911434930387529311-y.jpg" alt="Imagen 9">
+    </a>
+    <a href="https://wa.me//+5351246102" target="_blank">
+        <img src="https://i.ibb.co/N35xjcC/photo-4911434930387529312-y.jpg" alt="Imagen 10">
+    </a>
+</div>
+
+
+    <!-- Contenedor de búsqueda -->
+    <div class="search-container">
+        <input type="text" placeholder="🔎 Buscar canales por su nombre...">
+    </div>
+
+<!-- Tarjetas de juegos -->
+    <div class="cards">
+    <div class="card">
+        <img src="https://i.ibb.co/BG5sdwq/photo-5154685157725286162-x.jpg" alt="Robbery Bob">
+        <h2>Películas y Series</h2>
+        <h3>✅ Categoría: Películas</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vb0p7zMAzNboitxmv201'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/sVkS9Z4/photo-5175150479322230321-x.jpg" alt="Clash Royale">
+        <h2>Educación Sexual</h2>
+        <h3>✅ Categoría: Educativo</h3>
+        <p>+1.7k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VatUlg83bbV3NElzPu0t'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/GxBb9sz/photo-5168249815497289327-x.jpg" alt="Robbery Bob">
+        <h2>Indirectas y Videos</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+8k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VasV1toJJhzT6vAEni2u'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/9nqnBPV/photo-4907179468200718008-x.jpg" alt="Robbery Bob">
+        <h2>Frases y Memes</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+11k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaOKYh2DjiOZx9yODJ3i'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/yfvMMdP/photo-4933953332251307667-y.jpg" alt="Clash Royale">
+        <h2>Aprende Inglés Gratis</h2>
+        <h3>✅ Categoría: Educativo</h3>
+        <p>+600</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VawiBipLtOj6yJZhH714'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/Hn6hZhg/photo-5168249815497289331-y.jpg" alt="Robbery Bob">
+        <h2>Verdadero o Falso</h2>
+        <h3>✅ Categoría: Trivia</h3>
+        <p>+100</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaxKv4q9hXF1bLQz4k0h'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/z4m2kK4/photo-4933953332251307668-x.jpg" alt="Clash Royale">
+        <h2>Stickerslandia</h2>
+        <h3>✅ Categoría: Entretenimiento</h3>
+        <p>+2k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VafaRlf5vKAGwXbWAN05'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/GvxmXY4/photo-5154685157725286165-x.jpg" alt="Robbery Bob">
+        <h2>Recetas de Cocina</h2>
+        <h3>✅ Categoría: Recetas</h3>
+        <p>+200</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vax6FjYLo4hmcpI8JL19'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/1bwBykF/photo-5154685157725286161-x.jpg" alt="Clash Royale">
+        <h2>Imágenes para dedicar</h2>
+        <h3>✅ Categoría: Imágenes</h3>
+        <p>+400</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaMBupS8V0tnG6JyAI2S'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/XprYmJv/photo-4902727726008481907-x.jpg" alt="Clash Royale">
+        <h2>Consejos de Belleza</h2>
+        <h3>✅ Categoría: Salud</h3>
+        <p>+100</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vb2Ne819Gv7XWqilq80o'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/zHVz3Bq/photo-4907179468200718002-x.jpg" alt="Clash Royale">
+        <h2>Horóscopo Diario</h2>
+        <h3>✅ Categoría: Ciencia</h3>
+        <p>+7k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VamPHYv2UPBIqCbRrw2V'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/5LKw98h/photo-4933953332251307671-y.jpg" alt="Robbery Bob">
+        <h2>¿Sabías qué?</h2>
+        <h3>✅ Categoría: Curiosidades</h3>
+        <p>+2k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VasaYx589inr47hbjt20'">Ver Canal</button>
+    </div>
+         <div class="card">
+        <img src="https://i.ibb.co/j80TdPq/photo-4933953332251307669-y.jpg" alt="Clash Royale">
+        <h2>Ideas de Tatuajes</h2>
+        <h3>✅ Categoría: Arte</h3>
+        <p>+3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vajv1CL7oQhePAXXMK2O'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/PmfjCwL/photo-4933953332251307670-y.jpg" alt="Robbery Bob">
+        <h2>Trucos Psicológicos</h2>
+        <h3>✅ Categoría: Curiosidades</h3>
+        <p>+200</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaXf8oU9mrGabPulB93d'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/ng7FCDV/photo-5177122427656842614-x.jpg" alt="Robbery Bob">
+        <h2>Reflexionista</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+2.3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaqTS1b17EmrRlOmt23l'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/v4p3RpJ/photo-5177122427656842615-x.jpg" alt="Robbery Bob">
+        <h2>Un amor de secundaria</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+2.4k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vajv1CL7oQhePAXXMK2O'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/LPFcXhp/photo-4911434930387529305-x.jpg" alt="Robbery Bob">
+        <h2>Videos & Frases Sad</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+100k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VanjRZBEFeXiB53BAa1b'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/hLRf51z/photo-5186274259935276836-x.jpg" alt="Robbery Bob">
+        <h2>Videos de Instagram</h2>
+        <h3>✅ Categoría: Videos</h3>
+        <p>+156k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VadsDkQGE56jj8dBDW3R'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/X7DJ6QS/photo-5186274259935276837-x.jpg" alt="Clash Royale">
+        <h2>Somos adolescentes</h2>
+        <h3>✅ Categoría: Stickers</h3>
+        <p>+22k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaqxDTQ7z4ket9ZHqq15'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/L17SPDw/photo-5186274259935276838-x.jpg" alt="Robbery Bob">
+        <h2>Frases Videos Sad</h2>
+        <h3>✅ Categoría: Videos</h3>
+        <p>+22k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VamfRArBqbr0pUo7zs2X'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/bJN1wDr/photo-5186274259935276839-x.jpg" alt="Clash Royale">
+        <h2>Videos Memes Humor</h2>
+        <h3>✅ Categoría: Videos</h3>
+        <p>+17k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VajtVOP29752RvDUL13r'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/c1ny21X/photo-5186274259935276840-x.jpg" alt="Robbery Bob">
+        <h2>Stickers y Memes</h2>
+        <h3>✅ Categoría: Stickers</h3>
+        <p>+27k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaeBY1V3GJP7M3EJjw2L'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/8xt8v7N/photo-5186274259935276841-x.jpg" alt="Clash Royale">
+        <h2>Videos y Memes</h2>
+        <h3>✅ Categoría: Videos</h3>
+        <p>+31k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vah1jl8I7BeKfqf1qE1o'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/Xy0WSjy/photo-4907179468200717995-x.jpg" alt="Clash Royale">
+        <h2>I Love You</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+95k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VacCOZHBPzjT1S2gbU28'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/cxynqMP/photo-5168249815497289325-x.jpg" alt="Robbery Bob">
+        <h2>Una bandida enamorada</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1.6k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VamA1tf2f3EFI3eRQZ1u'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/BqkF8Rg/photo-5154685157725286143-x.jpg" alt="Clash Royale">
+        <h2>Videos - Frases - fotos</h2>
+        <h3>✅ Categoría: Imágenes</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vakv4OfJUM2WquMAAm0f'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/6wq4Fwy/photo-5170501615310974630-x.jpg" alt="Robbery Bob">
+        <h2>Stickers Pro</h2>
+        <h3>✅ Categoría: Stickers</h3>
+        <p>+22k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VawpBA7H5JLwJGG3SR0d'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/f2XyRVg/photo-5170501615310974631-x.jpg" alt="Clash Royale">
+        <h2>Rolitas - Música</h2>
+        <h3>✅ Categoría: Música</h3>
+        <p>+12k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Val9AQlLCoX0fsBTge3I'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/FwSVSqY/photo-5154685157725286144-x.jpg" alt="Robbery Bob">
+        <h2>Girls</h2>
+        <h3>✅ Categoría: Woman</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaksNf5BA1f3KeLFEZ06'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/Zc047FB/photo-5154685157725286145-x.jpg" alt="Clash Royale">
+        <h2>Ecos de El universo</h2>
+        <h3>✅ Categoría: Imágenes</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VafqwqQEquiUJI2LKl3J'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/j8B7p3B/photo-5154685157725286146-x.jpg" alt="Robbery Bob">
+        <h2>I fell into your cobwebs</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VarW6BQ2975KNr5ywV3B'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/fG4XFmm/photo-5154685157725286147-x.jpg" alt="Clash Royale">
+        <h2>2009</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+9k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vaaw775AYlUBiQL5Hf3Y'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/3f9gLkK/photo-5154685157725286148-x.jpg" alt="Robbery Bob">
+        <h2>Moon Girl</h2>
+        <h3>✅ Categoría: Arte</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaePVwFInlqJ23XcWF2o'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/hggjdSD/photo-5154685157725286149-x.jpg" alt="Clash Royale">
+        <h2>Un poquito de todo</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VacQqE72f3EIhiiz1A2F'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/SKdXz7j/photo-5154685157725286150-x.jpg" alt="Robbery Bob">
+        <h2>Frases</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+4k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaswZC01yT2I6JpVKg34'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/XLmcP8Y/photo-5154685157725286152-x.jpg" alt="Clash Royale">
+        <h2>Princess</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vab43tg60eBn1JPtyL0k'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/K9qzJjt/photo-5154685157725286153-x.jpg" alt="Robbery Bob">
+        <h2>Estados para mi admirador</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+2k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vb1Qg3XEVccQZOpZql1S'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/Wp7zXZM/photo-5154685157725286154-x.jpg" alt="Clash Royale">
+        <h2>Whatsapp channel</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VajK0SbDOQIa1kOmas1P'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/PQ2WfjH/photo-5154685157725286156-x.jpg" alt="Robbery Bob">
+        <h2>Stickers 24/7</h2>
+        <h3>✅ Categoría: Stickers</h3>
+        <p>+3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VamfKiiK5cDB6JDa1F0u'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/722Xdtm/photo-5154685157725286157-x.jpg" alt="Clash Royale">
+        <h2>Fans de Anuel AA</h2>
+        <h3>✅ Categoría: Música</h3>
+        <p>+3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vav4Q6WElah2PcZidw3b'">Ver Canal</button>
+    </div>
+    <div class="card">
+        <img src="https://i.ibb.co/W25tdrX/photo-5175150479322230322-x.jpg" alt="Robbery Bob">
+        <h2>Películas Diarias</h2>
+        <h3>✅ Categoría: Películas</h3>
+        <p>+5k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaszPViK0IBh9uprMH19'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/PZBgYrq/photo-5177122427656842616-x.jpg" alt="Robbery Bob">
+        <h2>Bandidos</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1.3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VamPHYv2UPBIqCbRrw2V'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/vVVj1qh/photo-5177122427656842612-x.jpg" alt="Robbery Bob">
+        <h2>Curioso World 2.0</h2>
+        <h3>✅ Categoría: Curiosidades</h3>
+        <p>+2.6k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VajEntE4Crff59crNI3h'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/sszSzVB/photo-5177122427656842628-x.jpg" alt="Robbery Bob">
+        <h2>La Flame Gang</h2>
+        <h3>✅ Categoría: Random</h3>
+        <p>+34</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VamE80C5a23wRJXB4726'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/GPDStny/photo-5177122427656842629-x.jpg" alt="Robbery Bob">
+        <h2>Insomnio</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+500</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VakdViALo4henIJBp70t'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/F6FztGT/photo-5177122427656842631-x.jpg" alt="Robbery Bob">
+        <h2>Filmes & Series</h2>
+        <h3>✅ Categoría: Películas</h3>
+        <p>+2.5k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vas3Gz3LdQelqpI6dp2L'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/k61MpTy/photo-5177122427656842632-x.jpg" alt="Robbery Bob">
+        <h2>Culpa Tuya</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+2k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vap0FU73rZZfC1mz610W'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/X4MpW12/photo-5177122427656842635-x.jpg" alt="Robbery Bob">
+        <h2>Adictos a Videos</h2>
+        <h3>✅ Categoría: Videos</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaqRLZn2f3EB1u97Nw0S'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/BfHZTrq/photo-5177122427656842636-x.jpg" alt="Robbery Bob">
+        <h2>Life</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1.1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VavC7JaFSAt5DQVETE0w'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/99G686L/photo-4900040901842285344-x.jpg" alt="Robbery Bob">
+        <h2>Somos Curiosos</h2>
+        <h3>✅ Categoría: Curiosidades</h3>
+        <p>+3.9k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaylhKl7oQhZgUfRnP3s'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/m9QbWrh/photo-5179374227470528290-x.jpg" alt="Robbery Bob">
+        <h2>Ganst Love</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+400</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VatwD9CLdQeW58QSyD14'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/hfZgkSx/photo-4907179468200717999-x.jpg" alt="Robbery Bob">
+        <h2>My Secret Place</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+200</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaoS35jI1rcrqOTZ3h0C'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/TYccdVf/photo-4907179468200717998-x.jpg" alt="Robbery Bob">
+        <h2>Palabras de Amor</h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+800</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Val6yZiLI8YU46kPKl1o'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/18Y4jrb/photo-4907179468200717997-x.jpg" alt="Robbery Bob">
+        <h2>Tu prima en Tanga</h2></h2>
+        <h3>✅ Categoría: Random</h3>
+        <p>+2.5k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VawPDDJLCoXBDGHQOQ2f'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/TLT1Bhq/photo-4907179468200718005-x.jpg" alt="Robbery Bob">
+        <h2>Frases de Bandidos</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VadrUgT2975B22QKrJ41'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/SxtVrXf/photo-4907179468200718006-x.jpg" alt="Robbery Bob">
+        <h2>Belcom</h2></h2>
+        <h3>✅ Categoría: Música</h3>
+        <p>+200</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VadX8g60VycFxqKdXl0G'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/vdCy256/photo-4909431268014402848-x.jpg" alt="Robbery Bob">
+        <h2>Noche hot</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+800</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vak91k972WTmBUad3P0v'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/Z2K3mcM/IMG-20250111-140240-088.jpg" alt="Robbery Bob">
+        <h2>Frases</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaZtiML4SpkOazI5qL1W'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/HYQfN4S/photo-4909431268014402849-x.jpg" alt="Robbery Bob">
+        <h2>Frases y más</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+600</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vay8l5b5EjxyzRVEwx0k'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/kDQpBgK/photo-4909431268014402851-x.jpg" alt="Robbery Bob">
+        <h2>777</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+500</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VajS1UvKWEKivOrbmY2K'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/NjZ7RXC/photo-4909431268014402852-x.jpg" alt="Robbery Bob">
+        <h2>Música</h2></h2>
+        <h3>✅ Categoría: Música</h3>
+        <p>+6k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VatFq971yT27rdolS13l'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/vwCWbHH/photo-4911434930387529313-x.jpg" alt="Robbery Bob">
+        <h2>12:12</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+700</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vai4HyO6WaKnWwmEyq1E'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/3F5Rcxm/photo-4911434930387529321-x.jpg" alt="Robbery Bob">
+        <h2>Videos y Frases de todo tipo</h2></h2>
+        <h3>✅ Categoría: Random</h3>
+        <p>+290k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vaa4EB28KMqmnFGhNr1W'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/9tY5Trv/photo-4911434930387529315-x.jpg" alt="Robbery Bob">
+        <h2>Películas y Series 2024</h2></h2>
+        <h3>✅ Categoría: Películas</h3>
+        <p>+65k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaiygFYHltY5KTZgGB2d'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/80YZQpF/photo-4911434930387529316-x.jpg" alt="Robbery Bob">
+        <h2>Frases y Videos de Amor</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+100k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VadvvBMCMY0BjmDJTV1W'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/MkcH07S/photo-4911434930387529317-x.jpg" alt="Robbery Bob">
+        <h2>Noticias de Futbol</h2></h2>
+        <h3>✅ Categoría: Deportes</h3>
+        <p>+7k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VakuWcmEVccNkRCZVE0A'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/zfL3xVF/photo-4911434930387529318-x.jpg" alt="Robbery Bob">
+        <h2>Android Mods APK</h2></h2>
+        <h3>✅ Categoría: Aplicaciones</h3>
+        <p>+3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VamgjRU60eBlJ2s53z13'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/KFL4snG/photo-4911434930387529319-x.jpg" alt="Robbery Bob">
+        <h2>Videos & Frases</h2></h2>
+        <h3>✅ Categoría: Videos</h3>
+        <p>+33k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VabQ21xEgGfQhgJ2Bb3w'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/HT9VCtB/photo-4911434930387529320-x.jpg" alt="Robbery Bob">
+        <h2>Videos y Frases para Estados</h2></h2>
+        <h3>✅ Categoría: Videos</h3>
+        <p>+40k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vae1PYsBvvsXbk8L6K2M'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/kDQpBgK/photo-4909431268014402851-x.jpg" alt="Robbery Bob">
+        <h2>Ashley</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vb10N1D3AzNQywGmfx2L'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/KFL4snG/photo-4911434930387529319-x.jpg" alt="Robbery Bob">
+        <h2>Videos + Música Urbana</h2></h2>
+        <h3>✅ Categoría: Videos</h3>
+        <p>+250k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaWE3xl9Bb5ouSTkdE3x'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/8DwqTxb/photo-4913686730201214433-x.jpg" alt="Robbery Bob">
+        <h2>Compañia el Duende</h2></h2>
+        <h3>✅ Categoría: Lotería</h3>
+        <p>+11k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaBtX6nLo4hcqR0Til0D'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/ZgqNwj6/photo-4913686730201214434-x.jpg" alt="Robbery Bob">
+        <h2>Compañia el Duende</h2></h2>
+        <h3>✅ Categoría: Adivinanzas</h3>
+        <p>+15k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaTXsTy2phHQWuav793e'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/1dRgWsf/photo-4913686730201214435-x.jpg" alt="Robbery Bob">
+        <h2>Rolitas Musicales y Frases</h2></h2>
+        <h3>✅ Categoría: Música</h3>
+        <p>+39k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaVb7p90lwghjFIgRG2B'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/7VFGYvs/photo-4913686730201214436-x.jpg" alt="Robbery Bob">
+        <h2>Momentos y Reflexiones</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+37k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaagCzi1SWsyL8aFXi0N'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/G7mrTRV/photo-4920562015064403476-x.jpg" alt="Robbery Bob">
+        <h2>Android Mods APK Premium</h2></h2>
+        <h3>✅ Categoría: Aplicaciones</h3>
+        <p>+19k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VajBufm0LKZBZoWGML2h'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/VL2w7BW/photo-4920562015064403477-x.jpg" alt="Robbery Bob">
+        <h2>Notas</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+800</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vao0eeCE50Ur1hk2Gj3l'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/d61stxq/photo-4920562015064403478-x.jpg" alt="Robbery Bob">
+        <h2>Akatsuki</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vagdpd4HwXbFw2Pex42u'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/Fmfqv8K/photo-4920562015064403483-x.jpg" alt="Robbery Bob">
+        <h2>Frases y Películas</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vae7fsCBfxo650ozks3P'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/1b5mQr5/photo-4922947478555307456-x.jpg" alt="Robbery Bob">
+        <h2>Familia K-pop</h2></h2>
+        <h3>✅ Categoría: Música</h3>
+        <p>+1.3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VavDaxs3WHTQccUrJA1B'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/prqKz0F/photo-4925199278368992606-x.jpg" alt="Robbery Bob">
+        <h2>Estados para Whatsapp</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+2.6k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaYrV8GDOQIbsabIdE2O'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/SJxtKW7/photo-4925199278368992607-x.jpg" alt="Robbery Bob">
+        <h2>Sabías qué?</h2></h2>
+        <h3>✅ Categoría: Curiosidades</h3>
+        <p>+2.4k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaulCAYBVJlDLfZLsu0C'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/1bqK0Hy/photo-4925199278368992611-x.jpg" alt="Robbery Bob">
+        <h2>Pixel Tavern Keeper</h2></h2>
+        <h3>✅ Categoría: Videojuegos</h3>
+        <p>+200</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vb2gZXo1yT1zj1TP6s1H'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/qnRvVyj/photo-4925199278368992612-x.jpg" alt="Robbery Bob">
+        <h2>Memestasis</h2></h2>
+        <h3>✅ Categoría: Memes</h3>
+        <p>+400</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VawkOms6RGJLNqkrZr2B'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/y8jPw7D/photo-4925199278368992613-x.jpg" alt="Robbery Bob">
+        <h2>Camino al éxito</h2></h2>
+        <h3>✅ Categoría: Motivación</h3>
+        <p>+2.6k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaczAQ5ISTkBKPWmXG0U'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/hY18v5M/photo-4925199278368992615-x.jpg" alt="Robbery Bob">
+        <h2>La lámpara</h2></h2>
+        <h3>✅ Categoría: Literatura</h3>
+        <p>+2.8k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaKKCb5GU3BRMQseAi05'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/0nhWVtX/photo-4925199278368992616-x.jpg" alt="Robbery Bob">
+        <h2>De estrellas a cicatrices</h2></h2>
+        <h3>✅ Categoría: Literatura</h3>
+        <p>+500</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaenjrsF1YlKmGr8ki2Y'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/hHr2WkF/photo-4925199278368992618-x.jpg" alt="Robbery Bob">
+        <h2>El Arte de ser una Chica</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+17k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VakIK88GehEN8LjGPT0b'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/BfGf01g/photo-4929490968604946443-x.jpg" alt="Robbery Bob">
+        <h2>Culpa tuya</h2></h2>
+        <h3>✅ Categoría: Películas</h3>
+        <p>+47k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Va9OWVuEwEjuViH1p52H'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/VBb39cW/photo-4929490968604946445-x.jpg" alt="Robbery Bob">
+        <h2>Letras con Sentidos</h2></h2>
+        <h3>✅ Categoría: Literatura</h3>
+        <p>+1k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029ValN4SEFMqrYkZjPpc0w'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/F725RBH/photo-4933953332251307672-x.jpg" alt="Robbery Bob">
+        <h2>Memes & Frases</h2></h2>
+        <h3>✅ Categoría: Memes</h3>
+        <p>+1.4k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029ValR3Yp4dTnRuVfXKN1e'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/BqNXStj/photo-4933953332251307673-x.jpg" alt="Robbery Bob">
+        <h2>Inefable</h2></h2>
+        <h3>✅ Categoría: Literatura</h3>
+        <p>+600</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VagrOl8G3R3p5bx7pg3C'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/wWB92Y1/photo-4933953332251307674-x.jpg" alt="Robbery Bob">
+        <h2>CubaMemes</h2></h2>
+        <h3>✅ Categoría: Memes</h3>
+        <p>+4.2k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaubYYr2f3EBvNFoeH3D'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/vLXZD2Z/photo-4933953332251307676-x.jpg" alt="Robbery Bob">
+        <h2>La Tierra de Oz</h2></h2>
+        <h3>✅ Categoría: Literatura</h3>
+        <p>+4.7k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vad1ljJJf05YTldxu30e'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/jRfQRxC/photo-4933953332251307677-x.jpg" alt="Robbery Bob">
+        <h2>Novenos Biblioteca</h2></h2>
+        <h3>✅ Categoría: Literatura</h3>
+        <p>+4.2k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaJ582S1Hsq2LjfqSb2K'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/p25HMML/photo-4933953332251307678-x.jpg" alt="Robbery Bob">
+        <h2>Beyond The Unknown</h2></h2>
+        <h3>✅ Categoría: Curiosidades</h3>
+        <p>+1.4k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VacmqxpADTO8um7BNH31'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/yWVRK9K/photo-4933953332251307679-x.jpg" alt="Robbery Bob">
+        <h2>Sentimientos Enlazados</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+1.2k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaYlJK9BfxoAEqP1NX34'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/Gcqfpyj/photo-4933953332251307680-x.jpg" alt="Robbery Bob">
+        <h2>Metanoia</h2></h2>
+        <h3>✅ Categoría: Literatura</h3>
+        <p>+2.8k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaUZ6ybEQIauXpdSlI2k'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/CmKn7ZZ/photo-4933953332251307681-x.jpg" alt="Robbery Bob">
+        <h2>L" Principito</h2></h2>
+        <h3>✅ Categoría: Frases</h3>
+        <p>+4.6k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaapQS6F6sn6Nnt2kC1C'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/C8qyh3T/photo-4933953332251307682-x.jpg" alt="Robbery Bob">
+        <h2>La Escritora</h2></h2>
+        <h3>✅ Categoría: Literatura</h3>
+        <p>+5.3k</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VaPMYyD5vKA6Z0YKKa2M'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/qmTKwrb/photo-4933953332251307683-x.jpg" alt="Robbery Bob">
+        <h2>Frases Videos De todo un Poco</h2></h2>
+        <h3>✅ Categoría: Random</h3>
+        <p>+700</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029Vb005QY4inojZCSCdO3f'">Ver Canal</button>
+    </div>
+        <div class="card">
+        <img src="https://i.ibb.co/7WHss4B/photo-4933953332251307687-x.jpg" alt="Robbery Bob">
+        <h2>Yely's Korean Journey</h2></h2>
+        <h3>✅ Categoría: Educativo</h3>
+        <p>+600</p>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
+        <button onclick="window.location.href='https://whatsapp.com/channel/0029VabtT15A2pLH1pXDOr1o'">Ver Canal</button>
+    </div>
+</div>
+    
+<!-- Más motivos para unirte -->
+<h2 class="reasons">Más motivos para unirte</h2>
+<div class="container-reasons">
+    <div class="reason">
+        <h3 class="reason-title">Disfruta del mejor contenido</h3>
+        <p class="reason-subtitle">Compilación de los mejores canales de todo Whatsapp y más.</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/3159/3159543.png" alt="Icono 1" class="icon">
+    </div>
+    <div class="reason">
+        <h3 class="reason-title">Más de 10 categorías diferentes</h3>
+        <p class="reason-subtitle">Guarda tu contenido favorito y siempre tendrás algo para ver.</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/2381/2381981.png" alt="Icono 2" class="icon">
+    </div>
+    <div class="reason">
+        <h3 class="reason-title">Los canales de Whatsapp tienen de todo</h3>
+        <p class="reason-subtitle">Desde música, películas, libros, frases y mucho más.</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/18094/18094046.png" alt="Icono 3" class="icon">
+    </div>
+    <div class="reason">
+        <h3 class="reason-title">Perfecto para tus Estados</h3>
+        <p class="reason-subtitle">Si te gusta subir Estados de Whatsapp en estos canales encontrarás la inspiración necesaria.</p>
+        <img src="https://cdn-icons-png.flaticon.com/512/1211/1211015.png" alt="Icono 4" class="icon">
+    </div>
+</div>
+
+<!-- Sección de Preguntas Frecuentes -->
+<h2 class="reasons">Preguntas frecuentes</h2>
+<div class="faq-container">
+    <div class="faq-item">
+        <button class="faq-question">¿Qué es nuestro catálogo?</button>
+        <div class="faq-answer">Una enorme colección de canales de Whatsapp en crecimiento ya que todos los días agregamos más canales.</div>
+    </div>
+    <div class="faq-item">
+        <button class="faq-question">¿Dónde puedo ver el catálogo?</button>
+        <div class="faq-answer">Disfruta donde quieras y cuando quieras de nuestro catálogo ya que al ser un sitio web, es compatible con todo tipo de sistemas operativos. </div>
+    </div>
+    <div class="faq-item">
+        <button class="faq-question">¿Qué puedo ver en este catálogo?</button>
+        <div class="faq-answer">La mejor colección de canales de Whatsapp simplemente tocando el botón ver canal que verás debajo de cada tarjeta.</div>
+    </div>
+</div>
+
+<div class="container">
+    <h1 class="title">¡Que comience la diversión!</h1>
+<button class="button" onclick="goToPeliculas()">Solicita que un admin agregue tu Canal ></button>
+</div>
+
+<script>
+     document.addEventListener("DOMContentLoaded", function() {
+        const searchInput = document.querySelector(".search-container input");
+        const cards = document.querySelectorAll(".card");
+
+        searchInput.addEventListener("input", function() {
+            const searchText = searchInput.value.toLowerCase();
+            cards.forEach(card => {
+                const title = card.querySelector("h2").textContent.toLowerCase();
+                card.style.display = title.includes(searchText) ? "block" : "none";
+            });
+        });
+    });
+    
+    function goToPeliculas() {
+        window.location.href = 'https://wa.me//+573166059302';
+    }
+
+    function goToServicios() {
+        window.location.href = 'vendedoresvip.html';
+    }
+
+// Función para manejar el acordeón
+const faqQuestions = document.querySelectorAll('.faq-question');
+
+faqQuestions.forEach((question) => {
+    question.addEventListener('click', () => {
+        const answer = question.nextElementSibling;
+
+        // Alternar la visibilidad de la respuesta
+        if (answer.style.display === 'block') {
+            answer.style.display = 'none';
+        } else {
+            answer.style.display = 'block';
+        }
+    });
+});
+</script>
+
+</body>
+</html>
