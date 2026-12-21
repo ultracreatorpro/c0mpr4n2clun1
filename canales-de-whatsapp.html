@@ -3,8 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Canales de WhatsApp | Directorio y Catálogo por Categorías</title>
-  <meta name="description" content="Descubre y únete a los mejores canales de WhatsApp organizados por categorías: frases, memes, películas, stickers, música, curiosidades y más.">
+
+  <!-- FAVICONS -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512x512.png">
+
+  <!-- SEO PRINCIPAL -->
+  <title>Canales de WhatsApp (2027) | Directorio por Categorías</title>
+  <meta name="description" content="Explora el mejor catálogo de canales de WhatsApp activos en 2027. Únete gratis por categorías: frases, memes, películas, stickers, música, libros y más.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://canalesdewhatsapp.com/">
+
+  <!-- OPEN GRAPH (Vista previa al compartir en WhatsApp, Facebook y Telegram) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://canalesdewhatsapp.com/">
+  <meta property="og:site_name" content="Canales de WhatsApp">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Canales de WhatsApp (2027) | Los Mejores por Categorías">
+  <meta property="og:description" content="Encuentra y únete en un clic a los mejores canales de WhatsApp: frases, videos, películas, memes, stickers, música y curiosidades.">
+  <meta property="og:image" content="https://canalesdewhatsapp.com/logo.png">
+
+  <!-- TWITTER / X CARD -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canales de WhatsApp (2027) | Directorio por Categorías">
+  <meta name="twitter:description" content="Catálogo actualizado con los mejores canales de WhatsApp organizados por categorías.">
+  <meta name="twitter:image" content="https://canalesdewhatsapp.com/logo.png">
+
+  <!-- DATOS ESTRUCTURADOS PARA GOOGLE (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Canales de WhatsApp - Directorio por Categorías",
+    "url": "https://canalesdewhatsapp.com/",
+    "description": "Directorio organizado por categorías con los mejores canales de WhatsApp activos: frases, películas, memes, stickers, música y más.",
+    "inLanguage": "es"
+  }
+  </script>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9EEJ70V5X8"></script>
@@ -208,6 +245,18 @@
       transform: translateY(-2px);
     }
 
+    /* Banner de publicidad centrado */
+    .ad-banner-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      min-height: 50px;
+      margin: 20px auto;
+      text-align: center;
+      overflow: hidden;
+    }
+
     /* Contenedor principal */
     .main-container {
       max-width: 1180px;
@@ -232,67 +281,156 @@
       gap: 8px;
     }
 
-    .section-hint {
-      font-size: 0.85rem;
-      color: var(--text-secondary);
+    /* Sección Canales Promocionados (Carrusel automático de 2 en 2) */
+    .promo-section {
+      margin: 28px 0 24px;
+    }
+
+    .promo-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      gap: 10px;
+    }
+
+    .promo-title {
+      font-size: clamp(1.15rem, 2.6vw, 1.4rem);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .promo-title::before {
+      content: '';
+      width: 4px;
+      height: 22px;
+      background: var(--accent-green);
+      border-radius: 99px;
+      display: inline-block;
+    }
+
+    .promo-link {
+      font-size: 0.82rem;
+      color: var(--accent-green);
+      text-decoration: none;
+      font-weight: 700;
       white-space: nowrap;
     }
 
-    /* Galería Top 10 */
-    .top-gallery {
+    .promo-link:hover {
+      text-decoration: underline;
+    }
+
+    .promo-list {
       display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 196px;
+      transition: opacity 0.25s ease;
+    }
+
+    .promo-list.fading {
+      opacity: 0;
+    }
+
+    .promo-card {
+      display: flex;
+      align-items: center;
       gap: 14px;
-      overflow-x: auto;
-      padding: 6px 2px 16px;
-      scroll-snap-type: x mandatory;
-      scrollbar-width: thin;
-      scrollbar-color: rgba(255,255,255,0.2) transparent;
-    }
-
-    .top-gallery::-webkit-scrollbar {
-      height: 6px;
-    }
-
-    .top-gallery::-webkit-scrollbar-thumb {
-      background: rgba(255, 255, 255, 0.18);
-      border-radius: 99px;
-    }
-
-    .top-item {
-      position: relative;
-      flex: 0 0 128px;
-      height: 205px;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      scroll-snap-align: start;
+      background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      transition: transform 0.22s ease, border-color 0.22s ease;
+      border-radius: var(--radius-lg);
+      padding: 12px 14px;
+      text-decoration: none;
+      color: var(--text-primary);
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
     }
 
-    .top-item:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent-green);
+    .promo-card:hover {
+      background: var(--bg-surface-hover);
+      border-color: var(--border-accent);
+      transform: translateY(-2px);
     }
 
-    .top-item img {
-      width: 100%;
-      height: 100%;
+    .promo-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
       object-fit: cover;
-      display: block;
+      flex-shrink: 0;
+      border: 2px solid var(--border-accent);
     }
 
-    .top-rank {
-      position: absolute;
-      top: 8px;
-      left: 8px;
-      background: rgba(11, 17, 23, 0.85);
-      color: var(--accent-gold);
-      font-size: 0.78rem;
-      font-weight: 800;
-      padding: 3px 8px;
-      border-radius: 8px;
-      border: 1px solid rgba(250, 204, 21, 0.4);
-      backdrop-filter: blur(4px);
+    .promo-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .promo-name {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .promo-desc {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+
+    .promo-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .promo-badge {
+      background: rgba(37, 211, 102, 0.14);
+      color: var(--accent-green);
+      border: 1px solid rgba(37, 211, 102, 0.3);
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    .promo-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .promo-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .promo-dot.active {
+      background: var(--accent-green);
+      width: 22px;
+      border-radius: 99px;
     }
 
     /* Buscador y Filtros de Categoría */
@@ -343,13 +481,9 @@
     }
 
     .category-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-    }
-
-    .category-chips::-webkit-scrollbar {
-      display: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .chip {
@@ -670,64 +804,40 @@
         <a href="https://t.me/PubliAdmin" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
           ➕ Agregar mi Canal
         </a>
-        <a href="https://t.me/PubliAdmin" class="btn btn-secondary">
+        <a href="https://t.me/PubliAdmin" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
           💼 Venta de Canales y Servicios
         </a>
       </div>
     </div>
   </header>
 
+  <!-- BANNER ADSTERRA 320x50 CENTRADO -->
+  <div class="ad-banner-center">
+    <script>
+      atOptions = {
+        'key' : '51bb3fa08a9899c219077edcb7368731',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+      };
+    </script>
+    <script data-cfasync="false" src="https://bicea.org/22/51bb3fa08a9899c219077edcb7368731"></script>
+  </div>
+
   <main class="main-container">
 
-    <!-- TOP 10 MENSUAL -->
-    <section>
-      <div class="section-header">
-        <h2 class="section-title">🏆 Top 10 Mensual</h2>
-        <span class="section-hint">Desliza →</span>
+    <!-- CANALES PROMOCIONADOS (CARRUSEL AUTOMÁTICO DE 2 EN 2) -->
+    <section class="promo-section">
+      <div class="promo-header">
+        <h2 class="promo-title">Canales promocionados</h2>
+        <a href="https://t.me/PubliAdmin" target="_blank" rel="noopener noreferrer" class="promo-link">
+          Anúnciate aquí →
+        </a>
       </div>
 
-      <div class="top-gallery">
-        <a class="top-item" href="https://whatsapp.com/channel/0029VbAlhkrEKyZKDD26Y533" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#1</span>
-          <img src="https://i.ibb.co/27Y0npCD/watermarked-img-14384692884202276013.webp" alt="Top 1" loading="lazy">
-        </a>
-        <a class="top-item" href="https://whatsapp.com/channel/0029VbAT2gr4NVic3cX0gZ3B" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#2</span>
-          <img src="https://i.ibb.co/7tXQC50f/20261220-012202-0000.png" alt="Top 2" loading="lazy">
-        </a>
-        <a class="top-item" href="https://whatsapp.com/channel/0029Vb5oov20gcfLy5x9Bx2V" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#3</span>
-          <img src="https://i.ibb.co/1BQc0Cn/Gemini-Generated-Image.jpg" alt="Top 3" loading="lazy">
-        </a>
-        <a class="top-item" href="https://whatsapp.com/channel/0029Vb5lf0n7tkj5ZSXdUM1f" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#4</span>
-          <img src="https://i.ibb.co/JjkZmDpf/Gemini-Generated-Image-1.jpg" alt="Top 4" loading="lazy">
-        </a>
-        <a class="top-item" href="https://whatsapp.com/channel/0029Vb9ZfHYFMqrckad1w41z" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#5</span>
-          <img src="https://i.ibb.co/VcC5tT5m/Gemini-Generated-Image-2.jpg" alt="Top 5" loading="lazy">
-        </a>
-        <a class="top-item" href="https://wa.me/5351246102" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#6</span>
-          <img src="https://i.ibb.co/RDYSgc6/photo-4911434930387529308-y.jpg" alt="Top 6" loading="lazy">
-        </a>
-        <a class="top-item" href="https://wa.me/5351246102" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#7</span>
-          <img src="https://i.ibb.co/p44QsyV/photo-4911434930387529309-y.jpg" alt="Top 7" loading="lazy">
-        </a>
-        <a class="top-item" href="https://wa.me/5351246102" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#8</span>
-          <img src="https://i.ibb.co/tmJDF82/photo-4911434930387529310-y.jpg" alt="Top 8" loading="lazy">
-        </a>
-        <a class="top-item" href="https://wa.me/5351246102" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#9</span>
-          <img src="https://i.ibb.co/w09T3kb/photo-4911434930387529311-y.jpg" alt="Top 9" loading="lazy">
-        </a>
-        <a class="top-item" href="https://wa.me/5351246102" target="_blank" rel="noopener noreferrer">
-          <span class="top-rank">#10</span>
-          <img src="https://i.ibb.co/N35xjcC/photo-4911434930387529312-y.jpg" alt="Top 10" loading="lazy">
-        </a>
-      </div>
+      <div class="promo-list" id="promoList"></div>
+      <div class="promo-dots" id="promoDots"></div>
     </section>
 
     <!-- BUSCADOR Y CATEGORÍAS -->
@@ -745,6 +855,10 @@
     </div>
 
     <section class="cards-grid" id="cardsGrid"></section>
+
+    <!-- ADSTERRA NATIVE BANNER -->
+    <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/c823727230ea6d0b00a1aec8d692802f"></script>
+    <div id="container-c823727230ea6d0b00a1aec8d692802f"></div>
 
     <!-- MOTIVOS PARA UNIRTE -->
     <section>
@@ -815,53 +929,136 @@
 
   <script>
     // =========================================================================
-    // LISTA DE CANALES (Para agregar uno nuevo, solo copia una línea al final)
+    // 1. LISTA DE CANALES PROMOCIONADOS (Edita nombres, descripciones y seguidores)
     // =========================================================================
-    const canales = [
-      { nombre: "Películas y Series", categoria: "Películas", seguidores: "+70k", img: "https://i.ibb.co/1tNrDFRw/Screenshot-20261219-220830-Whats-App-Business.png", url: "https://whatsapp.com/channel/0029VawmJp46mYPRvozyhp1N" },
-      { nombre: "Memes", categoria: "Memes", seguidores: "+60k", img: "https://i.ibb.co/1GvZtWP9/Screenshot-20261220-014753-Whats-App-Business.png", url: "https://whatsapp.com/channel/0029VakbdFdF6smvKPr8PO3i" },
-      { nombre: "Postres", categoria: "Recetas", seguidores: "+100k", img: "https://i.ibb.co/cX88TQzw/Screenshot-20261220-015049-Whats-App-Business.png", url: "https://whatsapp.com/channel/0029VbBmnL460eBgXFctJ832" },
-      { nombre: "Historias de Terror", categoria: "Literatura", seguidores: "+200k", img: "https://i.ibb.co/kshV5Gwj/Screenshot-20261220-015241-Whats-App-Business.png", url: "https://whatsapp.com/channel/0029Vb0nr2fHFxP4ni5hKX3z" },
-      { nombre: "Stickers 2026", categoria: "Stickers", seguidores: "+100k", img: "https://i.ibb.co/yctvrn97/Screenshot-20261220-020405-Whats-App.png", url: "https://whatsapp.com/channel/0029Vb6LhDf4yltMoZyuId1i" },
-      { nombre: "Stickers", categoria: "Stickers", seguidores: "+100k", img: "https://i.ibb.co/v4G4n6xS/Screenshot-20261220-020632-Whats-App.png", url: "https://whatsapp.com/channel/0029Vb7FSnB3mFY47qisw52G" },
-      { nombre: "Sobremesas", categoria: "Recetas", seguidores: "+80k", img: "https://i.ibb.co/VWJZ9vjN/Screenshot-20261220-020836-Whats-App.png", url: "https://whatsapp.com/channel/0029Vb6vMGtLdQeldei9xy0e" },
-      { nombre: "Recetas de México", categoria: "Recetas", seguidores: "+90k", img: "https://i.ibb.co/R47kYntd/Screenshot-20261220-021114-Whats-App-Business.png", url: "https://whatsapp.com/channel/0029VbAlf36L7UVanakpsL1F" },
-      { nombre: "Películas", categoria: "Películas", seguidores: "+60k", img: "https://i.ibb.co/M5MtrxSC/Screenshot-20261220-021310-Whats-App-Business.png", url: "https://whatsapp.com/channel/0029Vb7wI748V0tl60IZZm0f" },
-      { nombre: "Peinados", categoria: "Woman", seguidores: "+40k", img: "https://i.ibb.co/0VtcppR1/Screenshot-20261220-021539-Whats-App-Business.png", url: "https://whatsapp.com/channel/0029VbC1xC4DeOMxhBF9pK0B" },
-      { nombre: "Stickers Girls", categoria: "Stickers", seguidores: "+1k", img: "https://i.ibb.co/PmfjCwL/photo-4933953332251307670-y.jpg", url: "https://whatsapp.com/channel/0029VaXf8oU9mrGabPulB93d" },
-      { nombre: "De todo un poco", categoria: "Random", seguidores: "+3k", img: "https://i.ibb.co/FwSVSqY/photo-5154685157725286144-x.jpg", url: "https://whatsapp.com/channel/0029VaksNf5BA1f3KeLFEZ06" },
-      { nombre: "2009", categoria: "Frases", seguidores: "+3k", img: "https://i.ibb.co/fG4XFmm/photo-5154685157725286147-x.jpg", url: "https://whatsapp.com/channel/0029Vaaw775AYlUBiQL5Hf3Y" },
-      { nombre: "Alienni", categoria: "Frases", seguidores: "+1k", img: "https://i.ibb.co/XLmcP8Y/photo-5154685157725286152-x.jpg", url: "https://whatsapp.com/channel/0029Vab43tg60eBn1JPtyL0k" },
-      { nombre: "Frases", categoria: "Frases", seguidores: "+3k", img: "https://i.ibb.co/Wp7zXZM/photo-5154685157725286154-x.jpg", url: "https://whatsapp.com/channel/0029VajK0SbDOQIa1kOmas1P" },
-      { nombre: "Curioso World 2.0", categoria: "Curiosidades", seguidores: "+3k", img: "https://i.ibb.co/vVVj1qh/photo-5177122427656842612-x.jpg", url: "https://whatsapp.com/channel/0029VajEntE4Crff59crNI3h" },
-      { nombre: "Fondos de pantallas", categoria: "Imágenes", seguidores: "+24k", img: "https://i.ibb.co/F6FztGT/photo-5177122427656842631-x.jpg", url: "https://whatsapp.com/channel/0029Vas3Gz3LdQelqpI6dp2L" },
-      { nombre: "Ganst Love", categoria: "Frases", seguidores: "+1k", img: "https://i.ibb.co/m9QbWrh/photo-5179374227470528290-x.jpg", url: "https://whatsapp.com/channel/0029VatwD9CLdQeW58QSyD14" },
-      { nombre: "Tu prima en Tanga", categoria: "Random", seguidores: "+28k", img: "https://i.ibb.co/18Y4jrb/photo-4907179468200717997-x.jpg", url: "https://whatsapp.com/channel/0029VawPDDJLCoXBDGHQOQ2f" },
-      { nombre: "Stickers", categoria: "Stickers", seguidores: "+1k", img: "https://i.ibb.co/TLT1Bhq/photo-4907179468200718005-x.jpg", url: "https://whatsapp.com/channel/0029VadrUgT2975B22QKrJ41" },
-      { nombre: "Stupid Adolescence", categoria: "Frases", seguidores: "+5k", img: "https://i.ibb.co/Z2K3mcM/IMG-20250111-140240-088.jpg", url: "https://whatsapp.com/channel/0029VaZtiML4SpkOazI5qL1W" },
-      { nombre: "Si", categoria: "Frases", seguidores: "+2k", img: "https://i.ibb.co/kDQpBgK/photo-4909431268014402851-x.jpg", url: "https://whatsapp.com/channel/0029VajS1UvKWEKivOrbmY2K" },
-      { nombre: "Stickers", categoria: "Stickers", seguidores: "+84k", img: "https://i.ibb.co/NjZ7RXC/photo-4909431268014402852-x.jpg", url: "https://whatsapp.com/channel/0029VatFq971yT27rdolS13l" },
-      { nombre: "11:11", categoria: "Frases", seguidores: "+9k", img: "https://i.ibb.co/vwCWbHH/photo-4911434930387529313-x.jpg", url: "https://whatsapp.com/channel/0029Vai4HyO6WaKnWwmEyq1E" },
-      { nombre: "Videos Tik Tok", categoria: "Videos", seguidores: "+300k", img: "https://i.ibb.co/3F5Rcxm/photo-4911434930387529321-x.jpg", url: "https://whatsapp.com/channel/0029Vaa4EB28KMqmnFGhNr1W" },
-      { nombre: "Conociendo Cuba", categoria: "Random", seguidores: "+1k", img: "https://i.ibb.co/zfL3xVF/photo-4911434930387529318-x.jpg", url: "https://whatsapp.com/channel/0029VamgjRU60eBlJ2s53z13" },
-      { nombre: "Videos & Frases", categoria: "Videos", seguidores: "+100k", img: "https://i.ibb.co/KFL4snG/photo-4911434930387529319-x.jpg", url: "https://whatsapp.com/channel/0029VabQ21xEgGfQhgJ2Bb3w" },
-      { nombre: "Frases para Estados", categoria: "Frases", seguidores: "+100k", img: "https://i.ibb.co/HT9VCtB/photo-4911434930387529320-x.jpg", url: "https://whatsapp.com/channel/0029Vae1PYsBvvsXbk8L6K2M" },
-      { nombre: "Glow Up Tips", categoria: "Woman", seguidores: "+100k", img: "https://i.ibb.co/KFL4snG/photo-4911434930387529319-x.jpg", url: "https://whatsapp.com/channel/0029VaWE3xl9Bb5ouSTkdE3x" },
-      { nombre: "Bolita Cubana", categoria: "Bolita", seguidores: "+50k", img: "https://i.ibb.co/4w9hWfbQ/Screenshot-20261220-022538-Whats-App.png", url: "https://whatsapp.com/channel/0029VaBtX6nLo4hcqR0Til0D" },
-      { nombre: "Cuba bolita", categoria: "Bolita", seguidores: "+50k", img: "https://i.ibb.co/ZgqNwj6/photo-4913686730201214434-x.jpg", url: "https://whatsapp.com/channel/0029VaTXsTy2phHQWuav793e" },
-      { nombre: "Vibes Senja", categoria: "Música", seguidores: "+70k", img: "https://i.ibb.co/1dRgWsf/photo-4913686730201214435-x.jpg", url: "https://whatsapp.com/channel/0029VaVb7p90lwghjFIgRG2B" },
-      { nombre: "Android Mods APK Premium", categoria: "Aplicaciones", seguidores: "+30k", img: "https://i.ibb.co/G7mrTRV/photo-4920562015064403476-x.jpg", url: "https://whatsapp.com/channel/0029VajBufm0LKZBZoWGML2h" },
-      { nombre: "Sabías qué?", categoria: "Curiosidades", seguidores: "+10k", img: "https://i.ibb.co/SJxtKW7/photo-4925199278368992607-x.jpg", url: "https://whatsapp.com/channel/0029VaulCAYBVJlDLfZLsu0C" },
-      { nombre: "TXT", categoria: "Random", seguidores: "+100k", img: "https://i.ibb.co/hY18v5M/photo-4925199278368992615-x.jpg", url: "https://whatsapp.com/channel/0029VaKKCb5GU3BRMQseAi05" },
-      { nombre: "De estrellas a cicatrices", categoria: "Literatura", seguidores: "+1k", img: "https://i.ibb.co/0nhWVtX/photo-4925199278368992616-x.jpg", url: "https://whatsapp.com/channel/0029VaenjrsF1YlKmGr8ki2Y" },
-      { nombre: "Stickers", categoria: "Stickers", seguidores: "+30k", img: "https://i.ibb.co/F725RBH/photo-4933953332251307672-x.jpg", url: "https://whatsapp.com/channel/0029ValR3Yp4dTnRuVfXKN1e" },
-      { nombre: "La Tierra de Oz", categoria: "Literatura", seguidores: "+10k", img: "https://i.ibb.co/vLXZD2Z/photo-4933953332251307676-x.jpg", url: "https://whatsapp.com/channel/0029Vad1ljJJf05YTldxu30e" },
-      { nombre: "Novenos Biblioteca", categoria: "Literatura", seguidores: "+5k", img: "https://i.ibb.co/jRfQRxC/photo-4933953332251307677-x.jpg", url: "https://whatsapp.com/channel/0029VaJ582S1Hsq2LjfqSb2K" },
-      { nombre: "Sentimientos Enlazados", categoria: "Frases", seguidores: "+1k", img: "https://i.ibb.co/yWVRK9K/photo-4933953332251307679-x.jpg", url: "https://whatsapp.com/channel/0029VaYlJK9BfxoAEqP1NX34" },
-      { nombre: "SAM", categoria: "Frases", seguidores: "+10k", img: "https://i.ibb.co/CmKn7ZZ/photo-4933953332251307681-x.jpg", url: "https://whatsapp.com/channel/0029VaapQS6F6sn6Nnt2kC1C" },
-      { nombre: "La Escritora", categoria: "Literatura", seguidores: "+8k", img: "https://i.ibb.co/C8qyh3T/photo-4933953332251307682-x.jpg", url: "https://whatsapp.com/channel/0029VaPMYyD5vKA6Z0YKKa2M" },
+    const TIEMPO_CAMBIO_MS = 3500; // 3500 = 3.5 segundos (cambia a 2000 si quieres 2s)
+
+    const promocionados = [
+      {
+        nombre: "Stickers Flork Oficial",
+        desc: "Los mejores stickers virales y memes nuevos todos los días para tus chats.",
+        seguidores: "+1M",
+        img: "https://i.ibb.co/27Y0npCD/watermarked-img-14384692884202276013.webp",
+        url: "https://whatsapp.com/channel/0029VbAlhkrEKyZKDD26Y533"
+      },
+      {
+        nombre: "Stickers con Sonido",
+        desc: "Stickers animados y reacciones con audio para sorprender a tus amigos.",
+        seguidores: "+150k",
+        img: "https://i.ibb.co/7tXQC50f/20261220-012202-0000.png",
+        url: "https://whatsapp.com/channel/0029VbAT2gr4NVic3cX0gZ3B"
+      },
+      {
+        nombre: "Canal Destacado #3",
+        desc: "Contenido diario actualizado. Toca aquí para unirte gratis ahora mismo.",
+        seguidores: "+50k",
+        img: "https://i.ibb.co/1BQc0Cn/Gemini-Generated-Image.jpg",
+        url: "https://whatsapp.com/channel/0029Vb5oov20gcfLy5x9Bx2V"
+      },
+      {
+        nombre: "Canal Destacado #4",
+        desc: "Únete a nuestra comunidad activa con publicaciones nuevas cada día.",
+        seguidores: "+35k",
+        img: "https://i.ibb.co/JjkZmDpf/Gemini-Generated-Image-1.jpg",
+        url: "https://whatsapp.com/channel/0029Vb5lf0n7tkj5ZSXdUM1f"
+      },
+      {
+        nombre: "Canal Destacado #5",
+        desc: "Lo mejor de WhatsApp reunido en un solo lugar. ¡No te lo pierdas!",
+        seguidores: "+20k",
+        img: "https://i.ibb.co/VcC5tT5m/Gemini-Generated-Image-2.jpg",
+        url: "https://whatsapp.com/channel/0029Vb9ZfHYFMqrckad1w41z"
+      },
+      {
+        nombre: "Espacio Disponible VIP",
+        desc: "¿Quieres que tu canal aparezca aquí arriba? Toca para promocionarlo.",
+        seguidores: "VIP",
+        img: "https://i.ibb.co/RDYSgc6/photo-4911434930387529308-y.jpg",
+        url: "https://t.me/PubliAdmin"
+      }
     ];
 
+    // =========================================================================
+    // 2. LISTA PRINCIPAL DE CANALES
+    // =========================================================================
+    const canales = [
+      /* PEGA AQUÍ TU LISTA DE CANALES */
+    ];
+
+    // =========================================================================
+    // LÓGICA DEL CARRUSEL DE PROMOCIONADOS
+    // =========================================================================
+    const promoList = document.getElementById("promoList");
+    const promoDots = document.getElementById("promoDots");
+    const porPagina = 2;
+    const totalPaginas = Math.ceil(promocionados.length / porPagina);
+    let paginaActual = 0;
+    let promoTimer;
+
+    function renderPromo(pagina) {
+      promoList.classList.add("fading");
+
+      setTimeout(() => {
+        const inicio = pagina * porPagina;
+        const grupo = promocionados.slice(inicio, inicio + porPagina);
+
+        promoList.innerHTML = grupo.map(p => `
+          <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="promo-card">
+            <img src="${p.img}" alt="${p.nombre}" class="promo-avatar" loading="lazy">
+            <div class="promo-info">
+              <div class="promo-name">${p.nombre}</div>
+              <div class="promo-desc">${p.desc}</div>
+              <div class="promo-meta">
+                <span>👥 ${p.seguidores}</span>
+                <span class="promo-badge">Promocionado</span>
+              </div>
+            </div>
+          </a>
+        `).join("");
+
+        document.querySelectorAll(".promo-dot").forEach((dot, idx) => {
+          dot.classList.toggle("active", idx === pagina);
+        });
+
+        promoList.classList.remove("fading");
+      }, 200);
+    }
+
+    function buildPromoDots() {
+      promoDots.innerHTML = "";
+      for (let i = 0; i < totalPaginas; i++) {
+        const dot = document.createElement("button");
+        dot.className = "promo-dot" + (i === 0 ? " active" : "");
+        dot.setAttribute("aria-label", `Ver página ${i + 1}`);
+        dot.addEventListener("click", () => {
+          paginaActual = i;
+          renderPromo(paginaActual);
+          reiniciarTimer();
+        });
+        promoDots.appendChild(dot);
+      }
+    }
+
+    function iniciarTimer() {
+      clearInterval(promoTimer);
+      promoTimer = setInterval(() => {
+        paginaActual = (paginaActual + 1) % totalPaginas;
+        renderPromo(paginaActual);
+      }, TIEMPO_CAMBIO_MS);
+    }
+
+    function reiniciarTimer() {
+      iniciarTimer();
+    }
+
+    promoList.addEventListener("mouseenter", () => clearInterval(promoTimer));
+    promoList.addEventListener("mouseleave", iniciarTimer);
+    promoList.addEventListener("touchstart", () => clearInterval(promoTimer), { passive: true });
+    promoList.addEventListener("touchend", iniciarTimer);
+
+    // =========================================================================
+    // LÓGICA DEL DIRECTORIO Y CATEGORÍAS
+    // =========================================================================
     const cardsGrid = document.getElementById("cardsGrid");
     const categoryChips = document.getElementById("categoryChips");
     const searchInput = document.getElementById("searchInput");
@@ -869,7 +1066,7 @@
 
     let activeCategory = "Todas";
 
-        const iconosCategoria = {
+    const iconosCategoria = {
       "Todas": "🔥",
       "Frases": "💬",
       "Videos": "🎥",
@@ -897,7 +1094,6 @@
       "Motivación": "🚀"
     };
 
-    // Generar chips de categorías automáticamente ordenadas por cantidad
     function buildCategoryChips() {
       const counts = {};
       canales.forEach(c => {
@@ -923,8 +1119,6 @@
       });
     }
 
-
-    // Renderizar tarjetas según búsqueda y categoría
     function renderChannels() {
       const query = searchInput.value.trim().toLowerCase();
 
@@ -963,7 +1157,6 @@
       `).join("");
     }
 
-    // Eventos
     searchInput.addEventListener("input", renderChannels);
 
     document.querySelectorAll(".faq-question").forEach(btn => {
@@ -973,7 +1166,10 @@
       });
     });
 
-    // Inicializar
+    // Inicializar todo
+    buildPromoDots();
+    renderPromo(0);
+    iniciarTimer();
     buildCategoryChips();
     renderChannels();
   </script>
