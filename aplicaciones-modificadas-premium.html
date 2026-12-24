@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juegos</title>
+    <title>Juegos & APKS MOD | Descarga los Mejores Mods</title>
 
     <!-- Meta etiquetas de SEO -->
     <meta name="description" content="Descarga los mejores juegos y APKs modificados con monedas y gemas ilimitadas. ¡Explora una amplia colección y disfruta de tus juegos favoritos!">
@@ -19,426 +19,971 @@
     <meta name="twitter:title" content="Juegos y APKS MOD">
     <meta name="twitter:description" content="Descarga juegos y APKs modificados con monedas y gemas ilimitadas.">
     <meta name="twitter:image" content="https://i.ibb.co/6yxGKSn/20241106-024755-0000.png">
-    
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VJVSMGRHPV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-VJVSMGRHPV');
-</script>
+    <!-- Fuentes Gamer (Rajdhani + Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VJVSMGRHPV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-VJVSMGRHPV');
+    </script>
+
     <style>
-        /* Estilos generales */
-        body {
-            font-family: Arial, sans-serif;
+        :root {
+            --bg-dark: #090c12;
+            --bg-card: #121824;
+            --bg-card-hover: #172030;
+            --neon-green: #00e676;
+            --neon-cyan: #00d4ff;
+            --telegram-blue: #229ED9;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --glow-green: 0 0 18px rgba(0, 230, 118, 0.35);
+        }
+
+        * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
-        /* Encabezado */
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(circle at 15% 0%, rgba(0, 230, 118, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 85% 10%, rgba(0, 212, 255, 0.08) 0%, transparent 35%);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            line-height: 1.5;
+        }
+
+        /* ================= CABECERA GAMER ================= */
         header {
-            background-color: #28a745;
-            padding: 10px;
-            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(9, 12, 18, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(0, 230, 118, 0.2);
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 12px 20px;
             display: flex;
             align-items: center;
-            justify-content: flex-start;
-            gap: 60px;
+            justify-content: space-between;
+            gap: 16px;
         }
-        header img {
-            height: 50px;
-            margin-right: 8px;
-        }
-        header h1 {
-            font-size: 20px;
-        }
-        .external-link-icon {
-            font-size: 24px;
-            cursor: pointer;
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
             text-decoration: none;
-            color: white;
-            margin-left: 35px;
+            color: var(--text-main);
         }
-        .external-link-icon, .theme-toggle {
-            font-size: 28px;
+
+        .brand img {
+            height: 44px;
+            width: 44px;
+            object-fit: contain;
+            border-radius: 10px;
+            filter: drop-shadow(0 0 8px rgba(0, 230, 118, 0.45));
+        }
+
+        .brand-text h1 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.45rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: 1.1;
+            text-transform: uppercase;
+            background: linear-gradient(90deg, #ffffff 30%, var(--neon-green) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .brand-text span {
+            font-size: 0.72rem;
+            color: var(--neon-cyan);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-weight: 600;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: all 0.25s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--neon-green);
+            background: rgba(0, 230, 118, 0.1);
+        }
+
+        .nav-links a.btn-telegram-nav {
+            background: linear-gradient(135deg, #229ED9, #0077b5);
+            color: #fff;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: 0 0 15px rgba(34, 158, 217, 0.35);
+        }
+
+        .nav-links a.btn-telegram-nav:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 22px rgba(34, 158, 217, 0.6);
+            color: #fff;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-main);
+            font-size: 1.4rem;
+            padding: 6px 12px;
+            border-radius: 8px;
             cursor: pointer;
-            color: white;
-            margin-left: 35px;
         }
-        /* Contenedor de búsqueda */
-        .search-container {
-            padding: 10px;
-            background-color: #e3e1e1;
+
+        /* ================= HERO Y BUSCADOR ================= */
+        .hero {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 36px 20px 20px;
             text-align: center;
         }
-        .search-container input {
-            padding: 10px;
-            width: 85%;
-            border: 1px solid #ddd;
-            border-radius: 15px;
+
+        .hero-badge {
+            display: inline-block;
+            padding: 5px 14px;
+            border-radius: 50px;
+            background: rgba(0, 230, 118, 0.12);
+            border: 1px solid rgba(0, 230, 118, 0.35);
+            color: var(--neon-green);
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
         }
-        /* Tarjetas de juegos */
+
+        .hero h2 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.7rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .hero h2 span {
+            color: var(--neon-green);
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            max-width: 580px;
+            margin: 0 auto 24px;
+        }
+
+        .search-wrapper {
+            position: relative;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        .search-wrapper svg {
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            color: var(--neon-green);
+            pointer-events: none;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 15px 20px 15px 48px;
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 14px;
+            color: var(--text-main);
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.25s ease;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .search-input::placeholder {
+            color: #64748b;
+        }
+
+        .search-input:focus {
+            border-color: var(--neon-green);
+            box-shadow: 0 0 0 3px rgba(0, 230, 118, 0.18), 0 8px 24px rgba(0, 0, 0, 0.45);
+        }
+
+        /* ================= CONTENIDO Y TARJETAS ================= */
+        main {
+            flex: 1;
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--neon-green);
+            padding-left: 12px;
+        }
+
+        .section-header h3 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .games-count {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            background: rgba(255, 255, 255, 0.05);
+            padding: 4px 12px;
+            border-radius: 20px;
+            border: 1px solid var(--border-subtle);
+        }
+
         .cards {
-           display: flex;
-           flex-wrap: wrap;
-           justify-content: flex-start;
-           max-width: 1000px; /* Puedes ajustar este ancho según tu diseño */
-           margin: 0 auto; /* Centra el contenedor */
-           padding: 10px;
-           gap: 10px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+            gap: 20px;
         }
 
         .card {
-           background-color: #fff;
-           border: 1px solid #ddd;
-           border-radius: 5px;
-           width: calc(42% - 10px);
-           box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
-           padding: 15px;
-           text-align: center;
-        }
-
-        .card img {
-            width: 100%;
-            height: auto;
-            border-radius: 15px;
-        }
-        .card h2 {
-            font-size: 14px;
-            color: #333;
-        }
-        .card h3 {
-            font-size: 13px;
-            color: #555;
-        }
-        .card p {
-            font-size: 12px;
-            color: #777;
-        }
-        .card button {
-            background-color: #28a745;
-            color: white;
-            border: none;
-            padding: 10px;
-            width: 100%;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-        /* Menú inferior */
-        .footer-menu {
-            background-color: #424242;
-            color: white;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            overflow: hidden;
             display: flex;
-            justify-content: space-around;
-            padding: 10px 0;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-        }
-        .footer-menu div {
-            text-align: center;
-            font-size: 14px;
-            cursor: pointer;
-        }
-        .footer-menu div i {
-            display: block;
-            font-size: 20px;
-            margin-bottom: 5px;
+            flex-direction: column;
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+            position: relative;
         }
 
-        /* Contenido principal */
-        main {
-            flex: 1;
-            padding: 20px;
+        .card:hover {
+            transform: translateY(-6px);
+            background: var(--bg-card-hover);
+            border-color: rgba(0, 230, 118, 0.55);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55), var(--glow-green);
         }
-        footer {
-            background-color: #28a745;
-            color: #fff;
-            padding: 0.5px 5px;
+
+        .card-thumb {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            background: #0d1117;
+        }
+
+        .card-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        .card:hover .card-thumb img {
+            transform: scale(1.06);
+        }
+
+        .badge-mod {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: linear-gradient(135deg, var(--neon-green), #00b85c);
+            color: #05140b;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 6px;
+            letter-spacing: 0.8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+        }
+
+        .badge-ver {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            background: rgba(9, 12, 18, 0.82);
+            backdrop-filter: blur(4px);
+            color: var(--neon-cyan);
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 6px;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+
+        .card-body {
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 8px;
+        }
+
+        .card h2 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.2;
+        }
+
+        .mod-feature {
+            font-size: 0.8rem;
+            color: #cbd5e1;
+            background: rgba(0, 230, 118, 0.08);
+            border: 1px solid rgba(0, 230, 118, 0.18);
+            padding: 6px 10px;
+            border-radius: 8px;
+            line-height: 1.35;
+        }
+
+        .stars {
+            color: #fbbf24;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            margin-top: auto;
+            padding-top: 4px;
+        }
+
+        .btn-download {
+            margin-top: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 11px 14px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--neon-green), #00b359);
+            color: #04130a;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .btn-download:hover {
+            filter: brightness(1.1);
+            box-shadow: 0 0 18px rgba(0, 230, 118, 0.55);
+            transform: scale(1.02);
+        }
+
+        .no-results {
+            display: none;
             text-align: center;
+            padding: 50px 20px;
+            color: var(--text-muted);
+            background: var(--bg-card);
+            border: 1px dashed var(--border-subtle);
+            border-radius: 16px;
+            margin-top: 10px;
+        }
+
+        /* ================= BANNER TELEGRAM ================= */
+        .telegram-banner {
+            margin: 45px 0 20px;
+            padding: 32px 24px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, rgba(34, 158, 217, 0.18), rgba(0, 230, 118, 0.12));
+            border: 1px solid rgba(34, 158, 217, 0.35);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .telegram-banner h3 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.6rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .telegram-banner p {
+            color: var(--text-muted);
+            max-width: 520px;
+            font-size: 0.92rem;
+        }
+
+        .btn-telegram-big {
+            margin-top: 6px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #229ED9, #0077b5);
+            color: #fff;
+            text-decoration: none;
+            padding: 13px 28px;
+            border-radius: 12px;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 8px 20px rgba(34, 158, 217, 0.35);
+            transition: all 0.25s ease;
+        }
+
+        .btn-telegram-big:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 28px rgba(34, 158, 217, 0.55);
+        }
+
+        /* ================= PIE DE PÁGINA ================= */
+        footer {
+            margin-top: 30px;
+            background: #06080c;
+            border-top: 1px solid var(--border-subtle);
+            padding: 24px 20px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        footer strong {
+            color: var(--neon-green);
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(9, 12, 18, 0.98);
+                border-bottom: 1px solid rgba(0, 230, 118, 0.25);
+                flex-direction: column;
+                padding: 16px 20px;
+                gap: 10px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links a {
+                width: 100%;
+                text-align: center;
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .card-body {
+                padding: 11px;
+            }
+
+            .card h2 {
+                font-size: 1rem;
+            }
+
+            .mod-feature {
+                font-size: 0.74rem;
+                padding: 5px 7px;
+            }
+
+            .btn-download {
+                padding: 9px 10px;
+                font-size: 0.92rem;
+            }
         }
     </style>
 </head>
 <body>
 
-    <!-- Encabezado -->
+    <!-- Encabezado Gamer -->
     <header>
-        <div style="display: flex; align-items: center;">
-            <img src="https://i.ibb.co/6yxGKSn/20241106-024755-0000.png" alt="Logo">
-            <h1>JUEGOS & APKS MOD</h1>
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <img src="https://i.ibb.co/6yxGKSn/20241106-024755-0000.png" alt="Logo Juegos y APKS MOD">
+                <div class="brand-text">
+                    <h1>Juegos & APKS MOD</h1>
+                    <span>Android Gaming Hub</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#" class="active">Juegos</a>
+                <a href="aplicaciones.html">Aplicaciones</a>
+                <a href="https://t.me/ApkAndroideHacking" target="_blank" rel="noopener" class="btn-telegram-nav">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.35-.49.96-.75 3.78-1.65 6.31-2.74 7.58-3.27 3.61-1.51 4.35-1.77 4.84-1.78.11 0 .35.03.5.16.13.1.17.24.18.34.01.07.03.29.01.45z"/></svg>
+                    Telegram
+                </a>
+            </nav>
         </div>
-        <span class="theme-toggle" onclick="toggleTheme()">🌞</span>
     </header>
 
-    <!-- Contenedor de búsqueda -->
-    <div class="search-container">
-        <input type="text" placeholder="Buscar juegos...">
-    </div>
+    <!-- Sección Hero + Buscador -->
+    <section class="hero">
+        <div class="hero-badge">⚡ Actualizados & Verificados</div>
+        <h2>Descarga los mejores <span>Juegos MOD</span></h2>
+        <p>Desbloquea monedas, gemas, energía ilimitada y funciones VIP en tus títulos favoritos de Android.</p>
 
-    <!-- Botón para unirse al canal de Telegram -->
-<div style="text-align: center; margin-top: 10px;">
-    <button style="background-color: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 20px; cursor: pointer;"
-            onclick="window.location.href='https://t.me/ApkAndroideHacking'">
-        Únete a nuestro canal de Telegram
-    </button>
-</div>
+        <div class="search-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="searchInput" class="search-input" placeholder="Buscar juegos (ej. GTA, Free Fire, Clash)...">
+        </div>
+    </section>
 
-    <!-- Tarjetas de juegos -->
-    <div class="cards">
-    <div class="card">
-        <img src="https://i.ibb.co/8x4wyKS/photo-5050966804243000741-m.jpg" alt="Robbery Bob">
-        <h2>Robbery Bob</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>V1.27.3</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='robbery.html'">Descargar</button>
-    </div>
-    <div class="card">
-        <img src="https://i.ibb.co/Wkh8mGM/photo-4997163117565816620-x.jpg" alt="Clash Royale">
-        <h2>Clash of Clans</h2>
-        <h3>💎 Monedas y gemas ilimitadas</h3>
-        <p>V16.386.9</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='clash.html'">Descargar</button>
-    </div>
-    <div class="card">
-        <img src="https://i.ibb.co/wWXG5FM/photo-4997163117565816633-m.jpg" alt="Plants vs Zombies">
-        <h2>Plants vs Zombies 3</h2>
-        <h3>💎 Monedas y Soles ilimitados</h3>
-        <p>V11.8.1</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='plants.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/mCZ8TQq/photo-4997163117565816636-x.jpg" alt="Sonic Dash 2">
-        <h2>Sonic Dash 2</h2>
-        <h3>💎 Dinero y monedas ilimitadas</h3>
-        <p>V3.10.0</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='sonic.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/3kYMkWQ/photo-4997163117565816622-m.jpg" alt="Subway Surfers">
-        <h2>Subway Surfers</h2>
-        <h3>💎 Monedas y llaves ilimitadas</h3>
-        <p>V3.20.1</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='subway.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/LCGJWjj/photo-4997163117565816624-x.jpg" alt="Zombie Catchers">
-        <h2>Zombie Catchers</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>V1.32.7</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='zombie.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/2vcQD8c/photo-4997163117565816626-m.jpg" alt="Homescapes">
-        <h2>Homescapes</h2>
-        <h3>💎 Monedas y estrellas ilimitadas</h3>
-        <p>V6.5.2</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='homescapes.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/6WCLy1V/photo-4997163117565816628-x.jpg" alt="Cooking Fever">
-        <h2>Cooking Fever</h2>
-        <h3>💎 Monedas y gemas ilimitadas</h3>
-        <p>V21.2.2</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='cooking.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/prqhGss/photo-4997163117565816637-x.jpg" alt="Monopoly">
-        <h2>Monopoly</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>V1.13.2</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='monopoly.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/km05SNZ/IMG-20241107-223301-657.jpg" alt="GTA: Liberty City Stories">
-        <h2>GTA: Liberty City Stories</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>V2.4.298</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='gta.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/rss1GqB/IMG-20241107-222505-319.jpg" alt="Candy Crush Soda Saga">
-        <h2>Candy Crush Soda Saga</h2>
-        <h3>💎 Monedas y movimientos ilimitados</h3>
-        <p>V1.266.3</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='candy.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/wwSt5kT/IMG-20241107-213739-395.jpg" alt="The Simpsons: Tapped Out">
-        <h2>The Simpsons</h2>
-        <h3>💎 Efectivo y Donuts ilimitados</h3>
-        <p>V4.68.5</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='simpsons.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/rc7CFYg/IMG-20241107-213904-361.jpg" alt="Harry Potter: Hogwarts Mystery">
-        <h2>Harry Potter</h2>
-        <h3>💎 Monedas y energía ilimitada</h3>
-        <p>V5.9.8</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='harry.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/3kjNtgb/IMG-20241107-221352-796.jpg" alt="Zombie Tsunami">
-        <h2>Zombie Tsunami</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>V4.5.123</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='zombietsunami.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/7ydvvnb/IMG-20241107-212459-533.jpg" alt="Hill Climb Racing">
-        <h2>Hill Climb Racing</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>V1.62.3</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='hill.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/xgQq6Nx/IMG-20241107-192920-830.jpg" alt="Angry Birds 2">
-        <h2>Angry Birds 2</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>3.25.0</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='angry.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/GHx2Wmc/IMG-20241107-194701-549.jpg" alt="Temple Run 2">
-        <h2>Temple Run 2</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>1.114.0</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='temple.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/mHwqb2S/IMG-20241107-205501-247.jpg" alt="Dragon Ball Legends">
-        <h2>Dragon Ball Legends</h2>
-        <h3>💎 Modo Dios (inmortalidad)</h3>
-        <p>5.9.0</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='dragon.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/g9CPYQn/IMG-20241107-210738-266.jpg" alt="Gardenscapes">
-        <h2>Gardenscapes</h2>
-        <h3>💎 Monedas y llaves ilimitadas</h3>
-        <p>8.2.0</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='gardenscapes.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/55bvh6N/photo-5001634105506508840-m.jpg" alt="Free Fire MAX">
-        <h2>Free Fire MAX</h2>
-        <h3>💎 Monedas y diamantes ilimitados</h3>
-        <p>2.106.1</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='free.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/r6GGm1M/photo-5006216096876965547-m.jpg" alt="EA SPORTS FC™">
-        <h2>EA SPORTS FC</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>23.0.02</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='ea.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/6ZVkZm4/IMG-20241109-160734-476.jpg" alt="Beach Buggy Racing 2™">
-        <h2>Beach Buggy Racing 2</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>2024.11.06</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='beach.html'">Descargar</button>
-    </div>
-        <div class="card">
-        <img src="https://i.ibb.co/CWNvhfx/IMG-20241109-161229-296.jpg" alt="City Island 6™">
-        <h2>City Island 6</h2>
-        <h3>💎 Monedas y dinero ilimitado</h3>
-        <p>3.1.2</p>
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/003/355/389/small/five-5-star-rank-sign-illustration-free-vector.jpg" alt="Estrellas" style="width: 80px; margin: 0px auto;">
-        <button onclick="window.location.href='cityisland.html'">Descargar</button>
-    </div>
-</div>
+    <!-- Catálogo de Juegos -->
+    <main>
+        <div class="section-header">
+            <h3>Catálogo Destacado</h3>
+            <span class="games-count" id="gamesCount">23 juegos</span>
+        </div>
 
-    <!-- Botón para unirse al canal de Telegram -->
-<div style="text-align: center; margin-top: 10px;">
-    <button style="background-color: #4fa0f7; color: white; padding: 10px 20px; border: none; border-radius: 25px; cursor: pointer; margin-bottom: 20px;"
-            onclick="window.location.href='https://t.me/ApkAndroideHacking'">
-        Entra aquí para más juegos
-    </button>
-</div>
+        <div class="cards" id="cardsGrid">
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/8x4wyKS/photo-5050966804243000741-m.jpg" alt="Robbery Bob" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V1.27.3</span>
+                </div>
+                <div class="card-body">
+                    <h2>Robbery Bob</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='robbery.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/Wkh8mGM/photo-4997163117565816620-x.jpg" alt="Clash of Clans" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V16.386.9</span>
+                </div>
+                <div class="card-body">
+                    <h2>Clash of Clans</h2>
+                    <div class="mod-feature">💎 Monedas y gemas ilimitadas</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='clash.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/wWXG5FM/photo-4997163117565816633-m.jpg" alt="Plants vs Zombies 3" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V11.8.1</span>
+                </div>
+                <div class="card-body">
+                    <h2>Plants vs Zombies 3</h2>
+                    <div class="mod-feature">💎 Monedas y soles ilimitados</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='plants.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/mCZ8TQq/photo-4997163117565816636-x.jpg" alt="Sonic Dash 2" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V3.10.0</span>
+                </div>
+                <div class="card-body">
+                    <h2>Sonic Dash 2</h2>
+                    <div class="mod-feature">💎 Dinero y monedas ilimitadas</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='sonic.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/3kYMkWQ/photo-4997163117565816622-m.jpg" alt="Subway Surfers" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V3.20.1</span>
+                </div>
+                <div class="card-body">
+                    <h2>Subway Surfers</h2>
+                    <div class="mod-feature">💎 Monedas y llaves ilimitadas</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='subway.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/LCGJWjj/photo-4997163117565816624-x.jpg" alt="Zombie Catchers" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V1.32.7</span>
+                </div>
+                <div class="card-body">
+                    <h2>Zombie Catchers</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='zombie.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/2vcQD8c/photo-4997163117565816626-m.jpg" alt="Homescapes" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V6.5.2</span>
+                </div>
+                <div class="card-body">
+                    <h2>Homescapes</h2>
+                    <div class="mod-feature">💎 Monedas y estrellas ilimitadas</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='homescapes.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/6WCLy1V/photo-4997163117565816628-x.jpg" alt="Cooking Fever" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V21.2.2</span>
+                </div>
+                <div class="card-body">
+                    <h2>Cooking Fever</h2>
+                    <div class="mod-feature">💎 Monedas y gemas ilimitadas</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='cooking.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/prqhGss/photo-4997163117565816637-x.jpg" alt="Monopoly" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V1.13.2</span>
+                </div>
+                <div class="card-body">
+                    <h2>Monopoly</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='monopoly.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/km05SNZ/IMG-20241107-223301-657.jpg" alt="GTA: Liberty City Stories" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V2.4.298</span>
+                </div>
+                <div class="card-body">
+                    <h2>GTA: Liberty City Stories</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='gta.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/rss1GqB/IMG-20241107-222505-319.jpg" alt="Candy Crush Soda Saga" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V1.266.3</span>
+                </div>
+                <div class="card-body">
+                    <h2>Candy Crush Soda Saga</h2>
+                    <div class="mod-feature">💎 Monedas y movimientos ilimitados</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='candy.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/wwSt5kT/IMG-20241107-213739-395.jpg" alt="The Simpsons: Tapped Out" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V4.68.5</span>
+                </div>
+                <div class="card-body">
+                    <h2>The Simpsons</h2>
+                    <div class="mod-feature">💎 Efectivo y Donuts ilimitados</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='simpsons.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/rc7CFYg/IMG-20241107-213904-361.jpg" alt="Harry Potter: Hogwarts Mystery" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V5.9.8</span>
+                </div>
+                <div class="card-body">
+                    <h2>Harry Potter</h2>
+                    <div class="mod-feature">💎 Monedas y energía ilimitada</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='harry.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/3kjNtgb/IMG-20241107-221352-796.jpg" alt="Zombie Tsunami" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V4.5.123</span>
+                </div>
+                <div class="card-body">
+                    <h2>Zombie Tsunami</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='zombietsunami.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/7ydvvnb/IMG-20241107-212459-533.jpg" alt="Hill Climb Racing" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V1.62.3</span>
+                </div>
+                <div class="card-body">
+                    <h2>Hill Climb Racing</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='hill.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/xgQq6Nx/IMG-20241107-192920-830.jpg" alt="Angry Birds 2" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V3.25.0</span>
+                </div>
+                <div class="card-body">
+                    <h2>Angry Birds 2</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='angry.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/GHx2Wmc/IMG-20241107-194701-549.jpg" alt="Temple Run 2" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V1.114.0</span>
+                </div>
+                <div class="card-body">
+                    <h2>Temple Run 2</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='temple.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/mHwqb2S/IMG-20241107-205501-247.jpg" alt="Dragon Ball Legends" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V5.9.0</span>
+                </div>
+                <div class="card-body">
+                    <h2>Dragon Ball Legends</h2>
+                    <div class="mod-feature">💎 Modo Dios (inmortalidad)</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='dragon.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/g9CPYQn/IMG-20241107-210738-266.jpg" alt="Gardenscapes" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V8.2.0</span>
+                </div>
+                <div class="card-body">
+                    <h2>Gardenscapes</h2>
+                    <div class="mod-feature">💎 Monedas y llaves ilimitadas</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='gardenscapes.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/55bvh6N/photo-5001634105506508840-m.jpg" alt="Free Fire MAX" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V2.106.1</span>
+                </div>
+                <div class="card-body">
+                    <h2>Free Fire MAX</h2>
+                    <div class="mod-feature">💎 Monedas y diamantes ilimitados</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='free.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/r6GGm1M/photo-5006216096876965547-m.jpg" alt="EA SPORTS FC" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V23.0.02</span>
+                </div>
+                <div class="card-body">
+                    <h2>EA SPORTS FC</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='ea.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/6ZVkZm4/IMG-20241109-160734-476.jpg" alt="Beach Buggy Racing 2" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V2024.11.06</span>
+                </div>
+                <div class="card-body">
+                    <h2>Beach Buggy Racing 2</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='beach.html'">Descargar</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-thumb">
+                    <img src="https://i.ibb.co/CWNvhfx/IMG-20241109-161229-296.jpg" alt="City Island 6" loading="lazy">
+                    <span class="badge-mod">MOD APK</span>
+                    <span class="badge-ver">V3.1.2</span>
+                </div>
+                <div class="card-body">
+                    <h2>City Island 6</h2>
+                    <div class="mod-feature">💎 Monedas y dinero ilimitado</div>
+                    <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <button class="btn-download" onclick="window.location.href='cityisland.html'">Descargar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="no-results" id="noResults">
+            <h3>No se encontraron juegos</h3>
+            <p>Intenta buscar con otro nombre o revisa nuestro canal de Telegram para pedir un mod.</p>
+        </div>
+
+        <!-- Banner Telegram -->
+        <section class="telegram-banner">
+            <h3>¿Buscas más juegos o actualizaciones?</h3>
+            <p>Únete a nuestra comunidad oficial en Telegram para recibir lanzamientos diarios, APKs exclusivas y soporte directo.</p>
+            <a href="https://t.me/ApkAndroideHacking" target="_blank" rel="noopener" class="btn-telegram-big">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.35-.49.96-.75 3.78-1.65 6.31-2.74 7.58-3.27 3.61-1.51 4.35-1.77 4.84-1.78.11 0 .35.03.5.16.13.1.17.24.18.34.01.07.03.29.01.45z"/></svg>
+                Únete a nuestro canal de Telegram
+            </a>
+        </section>
+    </main>
 
     <!-- Pie de página -->
     <footer>
-        <p>© 2024 Juegos y Apks Mod. Todos los derechos reservados.</p>
+        <p>© 2026 <strong>Juegos y APKS MOD</strong>. Todos los derechos reservados.</p>
     </footer>
 
-    <!-- Menú inferior -->
-    <div class="footer-menu">
-        <div onclick="openSection('juegos')">
-            <i class="home-icon">🔴</i>
-            <span>Juegos</span>
-        </div>
-        <div onclick="openSection('aplicaciones')">
-            <i class="app-icon">🟡</i>
-            <span>Aplicaciones</span>
-        </div>
-        <div onclick="openSection('telegram')">
-            <i class="telegram-icon">🟢</i>
-            <span>Telegram</span>
-        </div>
-    </div>
-
     <script>
-    function toggleTheme() {
-        const body = document.body;
-        const themeToggle = document.querySelector('.theme-toggle');
-        
-        // Alterna entre fondo oscuro y claro
-        if (body.style.backgroundColor === 'black') {
-            body.style.backgroundColor = 'white';
-            body.style.color = 'black';
-            themeToggle.textContent = '🌞'; // Icono de sol para el modo claro
-        } else {
-            body.style.backgroundColor = 'black';
-            body.style.color = 'white';
-            themeToggle.textContent = '🌜'; // Icono de luna para el modo oscuro
-        }
-    }
-    document.addEventListener("DOMContentLoaded", function() {
-        const searchInput = document.querySelector(".search-container input");
-        const cards = document.querySelectorAll(".card");
+        document.addEventListener("DOMContentLoaded", function () {
+            // Menú móvil desplegable
+            const menuToggle = document.getElementById("menuToggle");
+            const navLinks = document.getElementById("navLinks");
 
-        searchInput.addEventListener("input", function() {
-            const searchText = searchInput.value.toLowerCase();
-            cards.forEach(card => {
-                const title = card.querySelector("h2").textContent.toLowerCase();
-                card.style.display = title.includes(searchText) ? "block" : "none";
+            menuToggle.addEventListener("click", () => {
+                navLinks.classList.toggle("open");
+                menuToggle.textContent = navLinks.classList.contains("open") ? "✕" : "☰";
+            });
+
+            // Buscador en tiempo real
+            const searchInput = document.getElementById("searchInput");
+            const cards = document.querySelectorAll(".card");
+            const noResults = document.getElementById("noResults");
+            const gamesCount = document.getElementById("gamesCount");
+
+            searchInput.addEventListener("input", function () {
+                const query = searchInput.value.trim().toLowerCase();
+                let visibleCount = 0;
+
+                cards.forEach(card => {
+                    const title = card.querySelector("h2").textContent.toLowerCase();
+                    const feature = card.querySelector(".mod-feature").textContent.toLowerCase();
+                    const match = title.includes(query) || feature.includes(query);
+
+                    card.style.display = match ? "flex" : "none";
+                    if (match) visibleCount++;
+                });
+
+                gamesCount.textContent = visibleCount === 1 ? "1 juego" : `${visibleCount} juegos`;
+                noResults.style.display = visibleCount === 0 ? "block" : "none";
             });
         });
-    });
-
-    function openSection(section) {
-        // Lógica para cambiar de sección. Puedes ajustar cada sección según tu necesidad.
-        if (section === 'juegos') {
-        } else if (section === 'aplicaciones') {
-            window.location.href = 'aplicaciones.html'; // Redirige a aplicaciones.html
-        } else if (section === 'telegram') {
-            window.location.href = 'https://t.me/ApkAndroideHacking'; // Enlace a Telegram
-        }
-    }
     </script>
 
 </body>
