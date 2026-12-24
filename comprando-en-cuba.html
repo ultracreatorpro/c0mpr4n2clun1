@@ -519,7 +519,7 @@
             display: block;
         }
         
-        /* Categorías Mejoradas con Emojis */
+        /* Categorías Mejoradas con Emojis (siempre visibles sin scroll) */
         .categories-wrapper {
             margin: 10px 0 18px;
         }
@@ -548,7 +548,6 @@
             transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
             user-select: none;
             white-space: nowrap;
-            flex-shrink: 0;
         }
 
         .category .cat-emoji {
@@ -1191,28 +1190,23 @@
                 font-size: 20px;
             }
 
-            /* Categorías en scroll horizontal limpio en móvil */
+            /* Categorías completas y visibles en filas compactas sin scroll */
             .categories {
-                flex-wrap: nowrap;
-                justify-content: flex-start;
-                overflow-x: auto;
-                padding: 4px 2px 10px;
-                gap: 8px;
-                -webkit-overflow-scrolling: touch;
-            }
-
-            .categories::-webkit-scrollbar {
-                height: 4px;
-            }
-
-            .categories::-webkit-scrollbar-thumb {
-                background: rgba(0, 42, 143, 0.25);
-                border-radius: 10px;
+                flex-wrap: wrap;
+                justify-content: center;
+                overflow-x: visible;
+                padding: 4px 0;
+                gap: 7px;
             }
 
             .category {
-                padding: 8px 14px;
-                font-size: 13px;
+                padding: 7px 12px;
+                font-size: 12.5px;
+                gap: 5px;
+            }
+
+            .category .cat-emoji {
+                font-size: 14px;
             }
 
             .province-filter-bar {
