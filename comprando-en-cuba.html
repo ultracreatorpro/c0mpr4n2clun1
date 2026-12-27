@@ -1351,6 +1351,8 @@
             <div class="category" data-category="varied"><span class="cat-emoji">🛍️</span> Variados</div>
             <div class="category" data-category="money"><span class="cat-emoji">💵</span> Divisas</div>
             <div class="category" data-category="vehicles"><span class="cat-emoji">🚘</span> Vehículos</div>
+            <div class="category" data-category="hardware"><span class="cat-emoji">🔨</span> Ferretería</div>
+
         </div>
     </section>
 
@@ -1524,6 +1526,19 @@
             <div class="products-grid" id="vehicles-container"></div>
         </div>
     </section>
+
+        <!-- Sección Ferretería -->
+    <section id="hardware" class="category-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>🔨 Ferretería</h2>
+                <p>Materiales de construcción, herramientas y artículos de ferretería</p>
+                <div class="title-accent"></div>
+            </div>
+            <div class="products-grid" id="hardware-container"></div>
+        </div>
+    </section>
+
 
     
     <!-- Sección del Video Explicativo -->
@@ -2008,7 +2023,7 @@
                 originalPrice: "18 USD",
                 discount: "22%",
                 popular: true,
-                category: "home",
+                category: "hardware",
                 location: "Plaza, La Habana",
                 whatsapp: "5351961744"
             },
@@ -2177,7 +2192,7 @@
                 originalPrice: "23 USD",
                 discount: "22%",
                 popular: true,
-                category: "home",
+                category: "hardware",
                 location: "Cerro, La Habana",
                 whatsapp: "5352818141"
             },
@@ -2255,7 +2270,7 @@
                 originalPrice: "26,000 CUP",
                 discount: "21%",
                 popular: true,
-                category: "home",
+                category: "hardware",
                 location: "Cerro, La Habana",
                 whatsapp: "5356002618"
             },
@@ -2333,7 +2348,7 @@
                 originalPrice: "70 USD",
                 discount: "21%",
                 popular: true,
-                category: "home",
+                category: "hardware",
                 location: "Playa, La Habana",
                 whatsapp: "5353014061"
             },
@@ -2431,7 +2446,7 @@
         }
 
         function renderProductsByCategory() {
-            const categories = ['all', 'electronics', 'home', 'fashion', 'meal', 'toys', 'services', 'houses', 'varied', 'money', 'vehicles'];
+            const categories = ['all', 'electronics', 'home', 'fashion', 'meal', 'toys', 'services', 'houses', 'varied', 'money', 'vehicles', 'hardware'];
             
             categories.forEach(category => {
                 const container = document.getElementById(`${category === 'all' ? 'products' : category}-container`);
