@@ -1000,7 +1000,7 @@ function triggerSlap() {
   // Destello cómic ¡PAF!
   const impactFx = document.getElementById("slapImpactFx");
   if (impactFx) {
-    const words = ["💥 ¡PAF!", "💥 ¡ZAS!", "💥 ¡PLAF!", "💥 ¡AUCH!"];
+    const words = ["💥", "💥*, "💥", "💥"];
     impactFx.textContent = words[Math.floor(Math.random() * words.length)];
     impactFx.classList.remove("show");
     void impactFx.offsetWidth;
