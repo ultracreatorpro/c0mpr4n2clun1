@@ -997,15 +997,7 @@ function triggerSlap() {
   void dollViewport.offsetWidth;
   dollViewport.classList.add("doll-shake");
 
-  // Destello cómic ¡PAF!
-  const impactFx = document.getElementById("slapImpactFx");
-  if (impactFx) {
-    const words = ["💥 ¡PAF!", "💥 ¡ZAS!", "💥 ¡PLAF!", "💥 ¡AUCH!"];
-    impactFx.textContent = words[Math.floor(Math.random() * words.length)];
-    impactFx.classList.remove("show");
-    void impactFx.offsetWidth;
-    impactFx.classList.add("show");
-  }
+  
 
   // Frase de reacción
   const randomSlapQuote = SLAP_QUOTES[Math.floor(Math.random() * SLAP_QUOTES.length)];
