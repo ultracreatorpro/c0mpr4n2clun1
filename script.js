@@ -682,6 +682,7 @@ const CATALOG = {
       id: "bg-pink",
       name: "Pasarela Rosa",
       emoji: "💖",
+      img: "pasarela.jpeg",
       canvasBg: "#ff99cc",
       cssBg: "radial-gradient(circle at 50% 35%, #ffe0f0 0%, #ff8cc6 100%)"
     },
@@ -689,6 +690,7 @@ const CATALOG = {
       id: "bg-stage",
       name: "Show TV",
       emoji: "🌟",
+      img: "show.jpeg",
       canvasBg: "#ffbe0b",
       cssBg: "repeating-conic-gradient(from 0deg at 50% 50%, #ffbe0b 0deg 15deg, #fb5607 15deg 30deg)"
     },
@@ -696,6 +698,7 @@ const CATALOG = {
       id: "bg-space",
       name: "Espacio",
       emoji: "🚀",
+      img: "marte.jpeg",
       canvasBg: "#1b0b3b",
       cssBg: "radial-gradient(circle at 30% 25%, #3a0ca3 0%, #10002b 75%)"
     },
@@ -703,6 +706,7 @@ const CATALOG = {
       id: "bg-beach",
       name: "Playa",
       emoji: "🏖️",
+      img: "playa.jpeg",
       canvasBg: "#4cc9f0",
       cssBg: "linear-gradient(180deg, #4cc9f0 0%, #90e0ef 58%, #ffd166 58%, #f4a261 100%)"
     },
@@ -710,6 +714,7 @@ const CATALOG = {
       id: "bg-gold",
       name: "Oro Puro",
       emoji: "🏆",
+      img: "oro.jpeg",
       canvasBg: "#ffd23f",
       cssBg: "radial-gradient(circle at 50% 30%, #fff3b0 0%, #ffd23f 55%, #e09f3e 100%)"
     },
@@ -717,6 +722,7 @@ const CATALOG = {
       id: "bg-disco",
       name: "Discoteca",
       emoji: "🪩",
+      img: "discoteca.jpeg",
       canvasBg: "#5a189a",
       cssBg: "radial-gradient(circle at 50% 20%, #ff006e 0%, #8338ec 50%, #10002b 100%)"
     },
@@ -724,6 +730,7 @@ const CATALOG = {
       id: "bg-golf",
       name: "Campo Golf",
       emoji: "⛳",
+      img: "golf.jpeg",
       canvasBg: "#52b788",
       cssBg: "linear-gradient(180deg, #8ecae6 0%, #8ecae6 55%, #52b788 55%, #2d6a4f 100%)"
     },
@@ -731,6 +738,7 @@ const CATALOG = {
       id: "bg-redcarpet",
       name: "Alfombra Roja",
       emoji: "🎬",
+      img: "alfombra.jpeg",
       canvasBg: "#9d0208",
       cssBg: "linear-gradient(180deg, #1e1e24 0%, #370617 58%, #d00000 58%, #9d0208 100%)"
     },
@@ -745,6 +753,7 @@ const CATALOG = {
       id: "bg-jail",
       name: "Rejas",
       emoji: "⛓️",
+      img: "carcel.jpeg",
       canvasBg: "#64748b",
       cssBg: "repeating-linear-gradient(90deg, #334155 0px, #334155 16px, #cbd5e1 16px, #cbd5e1 72px)"
     },
@@ -752,6 +761,7 @@ const CATALOG = {
       id: "bg-jungle",
       name: "Selva",
       emoji: "🌴",
+      img: "selva.jpeg",
       canvasBg: "#2d6a4f",
       cssBg: "radial-gradient(circle at 50% 40%, #95d5b2 0%, #40916c 55%, #1b4332 100%)"
     }
