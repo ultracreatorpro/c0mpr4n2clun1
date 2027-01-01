@@ -3,11 +3,25 @@
 // ==========================================
 const CONFIG = {
   watermark: "VisteATrump.com", // Pon aquí tu dominio o @usuario
-  baseImageSrc: "trump-base.png"
+  baseImageSrc: "trump-base.png",
+  slapImageSrc: "trump-bofetada.png", // Imagen de Trump recibiendo la bofetada
+  slapDurationMs: 950 // Tiempo que dura la cara de golpeado (en milisegundos)
 };
+
+// Frases graciosas al recibir una bofetada
+const SLAP_QUOTES = [
+  "¡Auch! ¡Eso fue un golpe ilegal, Fake News!",
+  "¡Tremenda bofetada! ¡Voy a demandar a esa mano!",
+  "¡Nadie aguanta una bofetada mejor que yo, créeme!",
+  "¡PAF! ¡Eso dolió más que las encuestas!",
+  "¡Oye! ¡Cuidado con el peinado, vale millones!",
+  "¡Un golpe terrible, el peor trato de la historia!"
+];
 
 // ==========================================
 // CATÁLOGO AMPLIADO DE PRENDAS, ACCESORIOS Y FONDOS
+// Para usar tus imágenes con fondo transparente en cualquier prenda,
+// borra su "svg" y pon: img: "ropa/archivo.webp", x: 50, y: 65, w: 60
 // ==========================================
 const CATALOG = {
   outfit: [
@@ -17,6 +31,8 @@ const CATALOG = {
       name: "Princesa Rosa",
       emoji: "👗",
       quote: "¡El vestido rosa más elegante de la historia! Disney me llamó, créeme. 10/10",
+      // Ejemplo cuando subas tu imagen:
+      // img: "ropa/vestido-princesa.webp", x: 50, y: 66, w: 58,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M375 510 Q500 560 625 510 L610 660 L390 660 Z" fill="#ff70a6"/>
@@ -654,9 +670,7 @@ const CATALOG = {
   ],
 
   // ==========================================
-  // FONDOS (Soporta imágenes en "img" y estilos CSS)
-  // Para agregar un fondo nuevo en PNG/JPG, solo pon:
-  // { id: "bg-nuevo", name: "Nombre", emoji: "🔥", img: "fondos/mi-fondo.png", canvasBg: "#d9f0ee" }
+  // FONDOS (Tus imágenes ya configuradas)
   // ==========================================
   bg: [
     {
@@ -674,10 +688,6 @@ const CATALOG = {
       img: "oficina-oval.jpg",
       canvasBg: "#f4e4c1"
     },
-    // --- Descomenta o copia estas líneas a medida que subas más imágenes a tu carpeta fondos/ ---
-    // { id: "bg-playa-pro", name: "Playa Mar-a-Lago", emoji: "🌴", img: "fondos/playa.png", canvasBg: "#4cc9f0" },
-    // { id: "bg-pasarela-pro", name: "Pasarela Moda", emoji: "📸", img: "fondos/pasarela.png", canvasBg: "#ff70a6" },
-    // { id: "bg-marte-pro", name: "Marte", emoji: "🪐", img: "fondos/marte.png", canvasBg: "#9d0208" },
     {
       id: "bg-pink",
       name: "Pasarela Rosa",
@@ -777,12 +787,19 @@ const state = {
   head: "none",
   acc: "none",
   bg: "bg-grid",
-  soundOn: true
+  soundOn: true,
+  slapCount: 0,
+  isSlapped: false
 };
+
+let currentBaseSrc = CONFIG.baseImageSrc;
+let slapImageAvailable = false;
+let slapTimer = null;
 
 // Referencias DOM
 const itemsGrid = document.getElementById("itemsGrid");
 const stageCard = document.getElementById("stageCard");
+const dollViewport = document.getElementById("dollViewport");
 const quoteBubble = document.getElementById("quoteBubble");
 const baseDollImg = document.getElementById("baseDollImg");
 const missingImgBanner = document.getElementById("missingImgBanner");
@@ -796,36 +813,232 @@ const layers = {
 };
 
 // ==========================================
-// SONIDO SINTETIZADO (Web Audio API)
+// SONIDOS SINTETIZADOS (Web Audio API)
 // ==========================================
 let audioCtx = null;
+function getAudioCtx() {
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  return audioCtx;
+}
+
 function playPop(freq = 520) {
   if (!state.soundOn) return;
   try {
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
+    const ctxAudio = getAudioCtx();
+    const osc = ctxAudio.createOscillator();
+    const gain = ctxAudio.createGain();
     osc.type = "triangle";
-    osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
-    osc.frequency.exponentialRampToValueAtTime(freq * 1.45, audioCtx.currentTime + 0.09);
-    gain.gain.setValueAtTime(0.14, audioCtx.currentTime);
-    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.11);
+    osc.frequency.setValueAtTime(freq, ctxAudio.currentTime);
+    osc.frequency.exponentialRampToValueAtTime(freq * 1.45, ctxAudio.currentTime + 0.09);
+    gain.gain.setValueAtTime(0.14, ctxAudio.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctxAudio.currentTime + 0.11);
     osc.connect(gain);
-    gain.connect(audioCtx.destination);
+    gain.connect(ctxAudio.destination);
     osc.start();
-    osc.stop(audioCtx.currentTime + 0.11);
+    osc.stop(ctxAudio.currentTime + 0.11);
   } catch (_) {}
+}
+
+function playSlapSound() {
+  if (!state.soundOn) return;
+  try {
+    const ctxAudio = getAudioCtx();
+    const now = ctxAudio.currentTime;
+
+    // 1. Chasquido agudo de bofetada (ruido blanco filtrado)
+    const bufferSize = Math.floor(ctxAudio.sampleRate * 0.16);
+    const buffer = ctxAudio.createBuffer(1, bufferSize, ctxAudio.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < bufferSize; i++) {
+      data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ctxAudio.sampleRate * 0.032));
+    }
+    const noise = ctxAudio.createBufferSource();
+    noise.buffer = buffer;
+
+    const filter = ctxAudio.createBiquadFilter();
+    filter.type = "bandpass";
+    filter.frequency.setValueAtTime(1400, now);
+    filter.Q.setValueAtTime(0.9, now);
+
+    const noiseGain = ctxAudio.createGain();
+    noiseGain.gain.setValueAtTime(0.85, now);
+    noiseGain.gain.exponentialRampToValueAtTime(0.01, now + 0.15);
+
+    noise.connect(filter);
+    filter.connect(noiseGain);
+    noiseGain.connect(ctxAudio.destination);
+    noise.start(now);
+
+    // 2. Golpe grave de impacto
+    const osc = ctxAudio.createOscillator();
+    const punchGain = ctxAudio.createGain();
+    osc.type = "sine";
+    osc.frequency.setValueAtTime(180, now);
+    osc.frequency.exponentialRampToValueAtTime(48, now + 0.11);
+    punchGain.gain.setValueAtTime(0.45, now);
+    punchGain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+    osc.connect(punchGain);
+    punchGain.connect(ctxAudio.destination);
+    osc.start(now);
+    osc.stop(now + 0.12);
+  } catch (_) {}
+}
+
+// ==========================================
+// BOTÓN FLOTANTE DE BOFETADA Y CONTADOR
+// (Inyectado automáticamente sin tocar HTML/CSS)
+// ==========================================
+function injectSlapUI() {
+  const style = document.createElement("style");
+  style.textContent = `
+    .slap-floating-btn {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      z-index: 25;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      background: #ff4d4d;
+      color: #ffffff;
+      border: 3px solid #1e1e24;
+      border-radius: 999px;
+      box-shadow: 4px 4px 0 #1e1e24;
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.08s, box-shadow 0.08s;
+    }
+    .slap-floating-btn:active {
+      transform: translate(3px, 3px) scale(0.95);
+      box-shadow: 1px 1px 0 #1e1e24;
+    }
+    .slap-counter-badge {
+      background: #ffd23f;
+      color: #1e1e24;
+      border: 2px solid #1e1e24;
+      border-radius: 999px;
+      padding: 1px 8px;
+      font-size: 0.85rem;
+      min-width: 26px;
+      text-align: center;
+    }
+    .slap-impact-fx {
+      position: absolute;
+      top: 32%;
+      left: 55%;
+      transform: translate(-50%, -50%) scale(0.3) rotate(-12deg);
+      z-index: 26;
+      font-family: 'Bangers', cursive;
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+      color: #ffd23f;
+      -webkit-text-stroke: 2px #1e1e24;
+      text-shadow: 4px 4px 0 #ff4d4d;
+      pointer-events: none;
+      opacity: 0;
+    }
+    .slap-impact-fx.show {
+      animation: slapSplash 0.65s ease-out forwards;
+    }
+    @keyframes slapSplash {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.4) rotate(-18deg); }
+      25% { opacity: 1; transform: translate(-50%, -55%) scale(1.2) rotate(8deg); }
+      100% { opacity: 0; transform: translate(-50%, -75%) scale(1.05) rotate(12deg); }
+    }
+    .doll-shake {
+      animation: dollSlapShake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+    }
+    @keyframes dollSlapShake {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      15% { transform: translate(18px, -6px) rotate(7deg); }
+      35% { transform: translate(-14px, 4px) rotate(-6deg); }
+      55% { transform: translate(10px, -2px) rotate(4deg); }
+      75% { transform: translate(-6px, 2px) rotate(-2deg); }
+      100% { transform: translate(0, 0) rotate(0deg); }
+    }
+  `;
+  document.head.appendChild(style);
+
+  const slapBtn = document.createElement("button");
+  slapBtn.id = "btnSlap";
+  slapBtn.className = "slap-floating-btn";
+  slapBtn.title = "¡Darle una bofetada!";
+  slapBtn.innerHTML = `👋 Bofetada <span id="slapCounter" class="slap-counter-badge">0</span>`;
+  stageCard.appendChild(slapBtn);
+
+  const impactFx = document.createElement("div");
+  impactFx.id = "slapImpactFx";
+  impactFx.className = "slap-impact-fx";
+  impactFx.textContent = "💥 ¡PAF!";
+  stageCard.appendChild(impactFx);
+
+  slapBtn.addEventListener("click", triggerSlap);
+}
+
+function triggerSlap() {
+  state.slapCount++;
+  const counterEl = document.getElementById("slapCounter");
+  if (counterEl) counterEl.textContent = state.slapCount;
+
+  playSlapSound();
+
+  // Cambiar SOLO el personaje (el fondo NO se toca)
+  if (slapImageAvailable) {
+    state.isSlapped = true;
+    baseDollImg.src = CONFIG.slapImageSrc;
+  }
+
+  // Sacudida del muñeco
+  dollViewport.classList.remove("doll-shake");
+  void dollViewport.offsetWidth;
+  dollViewport.classList.add("doll-shake");
+
+  // Destello cómic ¡PAF!
+  const impactFx = document.getElementById("slapImpactFx");
+  if (impactFx) {
+    const words = ["💥 ¡PAF!", "💥 ¡ZAS!", "💥 ¡PLAF!", "💥 ¡AUCH!"];
+    impactFx.textContent = words[Math.floor(Math.random() * words.length)];
+    impactFx.classList.remove("show");
+    void impactFx.offsetWidth;
+    impactFx.classList.add("show");
+  }
+
+  // Frase de reacción
+  const randomSlapQuote = SLAP_QUOTES[Math.floor(Math.random() * SLAP_QUOTES.length)];
+  quoteBubble.textContent = `"${randomSlapQuote}"`;
+  quoteBubble.classList.remove("pop");
+  void quoteBubble.offsetWidth;
+  quoteBubble.classList.add("pop");
+
+  // Volver a la cara normal tras el impacto
+  clearTimeout(slapTimer);
+  slapTimer = setTimeout(() => {
+    state.isSlapped = false;
+    baseDollImg.src = currentBaseSrc;
+  }, CONFIG.slapDurationMs);
 }
 
 // ==========================================
 // CARGA DE IMAGEN BASE Y FALLBACK
 // ==========================================
-baseDollImg.src = CONFIG.baseImageSrc;
+baseDollImg.src = currentBaseSrc;
 baseDollImg.onerror = () => {
-  missingImgBanner.classList.remove("hidden");
+  if (state.isSlapped) {
+    state.isSlapped = false;
+    slapImageAvailable = false;
+    baseDollImg.src = currentBaseSrc;
+  } else {
+    missingImgBanner.classList.remove("hidden");
+  }
 };
 baseDollImg.onload = () => {
-  missingImgBanner.classList.add("hidden");
+  if (!state.isSlapped) {
+    missingImgBanner.classList.add("hidden");
+  }
 };
 
 localImgInput.addEventListener("change", (e) => {
@@ -833,7 +1046,8 @@ localImgInput.addEventListener("change", (e) => {
   if (!file) return;
   const reader = new FileReader();
   reader.onload = (ev) => {
-    baseDollImg.src = ev.target.result;
+    currentBaseSrc = ev.target.result;
+    baseDollImg.src = currentBaseSrc;
   };
   reader.readAsDataURL(file);
 });
@@ -861,14 +1075,27 @@ function getItem(cat, id) {
   return CATALOG[cat].find((x) => x.id === id);
 }
 
+// Soporta imágenes PNG/WebP transparentes con posición (x, y) y tamaño (w)
 function renderLayerContent(container, item) {
   container.innerHTML = "";
   if (!item || item.id === "none") return;
   if (item.img) {
+    const wrap = document.createElement("div");
+    wrap.style.position = "absolute";
+    wrap.style.left = `${item.x ?? 50}%`;
+    wrap.style.top = `${item.y ?? 50}%`;
+    wrap.style.width = `${item.w ?? 100}%`;
+    wrap.style.transform = "translate(-50%, -50%)";
+
     const img = document.createElement("img");
     img.src = item.img;
     img.className = "item-png";
-    container.appendChild(img);
+    img.style.width = "100%";
+    img.style.height = "auto";
+    img.style.display = "block";
+
+    wrap.appendChild(img);
+    container.appendChild(wrap);
   } else if (item.svg) {
     container.innerHTML = item.svg;
   }
@@ -1026,7 +1253,16 @@ async function drawSvgOrImg(item) {
   }
   if (!src) return;
   const img = await loadImage(src);
-  ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+  if (item.img) {
+    const cx = ((item.x ?? 50) / 100) * canvas.width;
+    const cy = ((item.y ?? 50) / 100) * canvas.height;
+    const dw = ((item.w ?? 100) / 100) * canvas.width;
+    const dh = dw * (img.naturalHeight / img.naturalWidth);
+    ctx.drawImage(img, cx - dw / 2, cy - dh / 2, dw, dh);
+  } else {
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+  }
 }
 
 function drawRoundedRect(x, y, w, h, r) {
@@ -1065,9 +1301,7 @@ async function generateExportImage() {
     try {
       const bgImg = await loadImage(bgObj.img);
       drawImageCover(bgImg, W, H);
-    } catch (_) {
-      // Si falta el archivo de imagen, conserva el color de respaldo
-    }
+    } catch (_) {}
   } else if (state.bg === "bg-grid") {
     ctx.strokeStyle = "#b4dcd8";
     ctx.lineWidth = 3;
@@ -1173,7 +1407,26 @@ exportModal.addEventListener("click", (e) => {
   if (e.target === exportModal) exportModal.classList.add("hidden");
 });
 
+// ==========================================
+// PRECARGA SILENCIOSA (Fondos, ropa e imagen de bofetada)
+// ==========================================
+window.addEventListener("load", () => {
+  const slapPreload = new Image();
+  slapPreload.onload = () => { slapImageAvailable = true; };
+  slapPreload.onerror = () => { slapImageAvailable = false; };
+  slapPreload.src = CONFIG.slapImageSrc;
+
+  ["bg", "outfit", "head", "acc"].forEach((cat) => {
+    CATALOG[cat].forEach((item) => {
+      if (item.img) {
+        const preload = new Image();
+        preload.src = item.img;
+      }
+    });
+  });
+});
+
 // Inicialización
+injectSlapUI();
 renderItems();
 updateStage(getItem("outfit", "none"));
-
