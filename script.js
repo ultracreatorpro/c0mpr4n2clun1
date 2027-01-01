@@ -7,9 +7,7 @@ const CONFIG = {
 };
 
 // ==========================================
-// CATÁLOGO DE PRENDAS Y FONDOS
-// Puedes reemplazar el "svg" de cualquier prenda por:
-// img: "img/vestido-rosa.png" (PNG transparente 1000x1250)
+// CATÁLOGO AMPLIADO DE PRENDAS, ACCESORIOS Y FONDOS
 // ==========================================
 const CATALOG = {
   outfit: [
@@ -32,6 +30,20 @@ const CATALOG = {
       </svg>`
     },
     {
+      id: "bride",
+      name: "Novia de Lujo",
+      emoji: "👰",
+      quote: "¡La boda del siglo! Nadie luce el blanco mejor que yo, todos lloraron. 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M375 520 Q435 555 500 520 Q565 555 625 520 L605 680 L395 680 Z" fill="#ffffff"/>
+          <path d="M395 680 L605 680 L765 995 Q500 1055 235 995 Z" fill="#f8fafc"/>
+          <path d="M395 680 Q500 725 605 680" fill="none" stroke="#ffd23f" stroke-width="14"/>
+          <path d="M310 920 Q500 975 690 920" fill="none" stroke="#cbd5e1" stroke-width="8" stroke-dasharray="16 12"/>
+        </g>
+      </svg>`
+    },
+    {
       id: "tutu",
       name: "Bailarina",
       emoji: "🩰",
@@ -41,6 +53,39 @@ const CATALOG = {
           <path d="M390 525 L610 525 L595 725 L405 725 Z" fill="#ff5d8f"/>
           <path d="M340 725 Q500 680 660 725 L750 845 Q650 890 570 855 Q500 895 430 855 Q350 890 250 845 Z" fill="#ffb3c6"/>
           <path d="M405 725 Q500 760 595 725" fill="none" stroke="#ffffff" stroke-width="14"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "mermaid",
+      name: "Sirena Glam",
+      emoji: "🧜",
+      quote: "¡Bajo el mar todo es enorme! Las escamas más brillantes del océano. 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <ellipse cx="430" cy="595" rx="52" ry="42" fill="#c77dff"/>
+          <ellipse cx="570" cy="595" rx="52" ry="42" fill="#c77dff"/>
+          <line x1="482" y1="595" x2="518" y2="595" stroke="#c77dff" stroke-width="14"/>
+          <path d="M365 740 Q500 715 635 740 L605 970 Q500 1015 395 970 Z" fill="#06d6a0"/>
+          <path d="M415 965 Q300 1020 275 1110 Q410 1085 500 1015 Q590 1085 725 1110 Q700 1020 585 965 Z" fill="#118ab2"/>
+          <path d="M410 810 Q455 835 500 810 Q545 835 590 810" fill="none" stroke="#049a73" stroke-width="8"/>
+          <path d="M420 880 Q460 905 500 880 Q540 905 580 880" fill="none" stroke="#049a73" stroke-width="8"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "bikini",
+      name: "Bikini Tropical",
+      emoji: "👙",
+      quote: "¡Listo para Mar-a-Lago! El bronceado más envidiado del planeta. 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
+          <line x1="360" y1="600" x2="640" y2="600" stroke="#ff006e" stroke-width="12"/>
+          <polygon points="375,620 435,540 485,620" fill="#ff006e"/>
+          <polygon points="515,620 565,540 625,620" fill="#ff006e"/>
+          <polygon points="355,755 645,755 545,895 455,895" fill="#ff006e"/>
+          <circle cx="435" cy="595" r="10" fill="#ffd23f" stroke="none"/>
+          <circle cx="565" cy="595" r="10" fill="#ffd23f" stroke="none"/>
         </g>
       </svg>`
     },
@@ -56,6 +101,82 @@ const CATALOG = {
           <text x="500" y="655" text-anchor="middle" font-family="Bangers, sans-serif" font-size="80" fill="#e63946" stroke="#1e1e24" stroke-width="4">T</text>
           <rect x="370" y="750" width="260" height="45" rx="10" fill="#ffd23f"/>
           <path d="M372 795 L628 795 L615 885 L500 915 L385 885 Z" fill="#e63946"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "hotdog",
+      name: "Disfraz Hot Dog",
+      emoji: "🌭",
+      quote: "¡El hot dog más grande y delicioso de Nueva York, garantizado! 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <rect x="315" y="490" width="370" height="460" rx="145" fill="#f4a261"/>
+          <rect x="375" y="470" width="250" height="500" rx="110" fill="#d62828"/>
+          <path d="M460 515 Q540 560 460 605 Q540 650 460 695 Q540 740 460 785 Q540 830 460 875 Q540 915 470 940" fill="none" stroke="#ffd23f" stroke-width="24" stroke-linecap="round"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "banana",
+      name: "Disfraz Banana",
+      emoji: "🍌",
+      quote: "¡Puro potasio de primera clase! Todo el mundo se vuelve loco con este look. 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M380 485 Q640 540 655 770 Q640 960 400 995 Q320 820 355 620 Z" fill="#ffe135"/>
+          <path d="M415 510 Q560 600 540 945" fill="none" stroke="#f4c430" stroke-width="12"/>
+          <rect x="365" y="465" width="46" height="32" rx="8" fill="#6b4226"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "cheerleader",
+      name: "Porrista",
+      emoji: "📣",
+      quote: "¡Dame una T! ¡Nadie anima una multitud mejor que yo! 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M380 520 L620 520 L605 735 L395 735 Z" fill="#e63946"/>
+          <polygon points="380,520 500,610 620,520" fill="#ffffff"/>
+          <text x="500" y="695" text-anchor="middle" font-family="Bangers, sans-serif" font-size="78" fill="#ffffff" stroke="#1e1e24" stroke-width="4">USA</text>
+          <path d="M395 735 L605 735 L685 900 L315 900 Z" fill="#1d3557"/>
+          <line x1="455" y1="735" x2="425" y2="900" stroke="#ffffff" stroke-width="12"/>
+          <line x1="545" y1="735" x2="575" y2="900" stroke="#ffffff" stroke-width="12"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "astronaut",
+      name: "Astronauta",
+      emoji: "👩‍🚀",
+      quote: "¡Vamos a Marte y será tremendo! La Fuerza Espacial luce increíble. 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M335 510 L665 510 L660 950 L535 950 L500 845 L465 950 L340 950 Z" fill="#f1f5f9"/>
+          <rect x="425" y="575" width="150" height="105" rx="14" fill="#cbd5e1"/>
+          <circle cx="465" cy="625" r="16" fill="#e63946"/>
+          <circle cx="510" cy="625" r="16" fill="#06d6a0"/>
+          <circle cx="550" cy="625" r="12" fill="#ffd23f"/>
+          <rect x="345" y="750" width="310" height="40" fill="#1d3557"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "hawaiian",
+      name: "Camisa Hawaiana",
+      emoji: "🌺",
+      quote: "¡Vacaciones de lujo! Las flores más tropicales que hayas visto. 9.8/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M345 515 L655 515 L645 815 L355 815 Z" fill="#00b4d8"/>
+          <line x1="500" y1="515" x2="500" y2="815" stroke="#1e1e24" stroke-width="8"/>
+          <circle cx="420" cy="610" r="28" fill="#ff006e"/>
+          <circle cx="420" cy="610" r="10" fill="#ffd23f"/>
+          <circle cx="580" cy="650" r="30" fill="#ffbe0b"/>
+          <circle cx="580" cy="650" r="10" fill="#ff006e"/>
+          <circle cx="430" cy="740" r="26" fill="#06d6a0"/>
+          <circle cx="575" cy="755" r="24" fill="#ff006e"/>
         </g>
       </svg>`
     },
@@ -91,6 +212,65 @@ const CATALOG = {
           <path d="M325 510 Q500 570 675 510 L655 570 Q500 620 345 570 Z" fill="#ffffff"/>
         </g>
       </svg>`
+    },
+    {
+      id: "toga",
+      name: "Emperador Romano",
+      emoji: "🏛️",
+      quote: "¡Julio César era bueno, pero mi toga es mucho más grande! 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M365 515 L635 590 L660 955 L340 955 Z" fill="#ffffff"/>
+          <path d="M365 515 L445 515 L645 775 L585 835 Z" fill="#d90429"/>
+          <line x1="355" y1="910" x2="645" y2="910" stroke="#ffd23f" stroke-width="18"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "disco",
+      name: "Fiebre Disco",
+      emoji: "🕺",
+      quote: "¡Nadie baila YMCA con más ritmo que yo! Puro brillo setentero. 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M355 515 L645 515 L630 820 L370 820 Z" fill="#9b5de5"/>
+          <polygon points="420,515 500,645 580,515" fill="#ffd23f"/>
+          <path d="M370 800 L630 800 L685 985 L520 985 L500 875 L480 985 L315 985 Z" fill="#f15bb5"/>
+          <rect x="370" y="775" width="260" height="36" fill="#ffd23f"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "prison",
+      name: "Traje a Rayas",
+      emoji: "🦓",
+      quote: "¡Las rayas verticales estilizan muchísimo! Fake News dicen otra cosa. 9/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M350 515 L650 515 L640 940 L520 940 L500 845 L480 940 L360 940 Z" fill="#ffffff"/>
+          <rect x="355" y="555" width="290" height="36" fill="#1e1e24"/>
+          <rect x="355" y="635" width="290" height="36" fill="#1e1e24"/>
+          <rect x="355" y="715" width="290" height="36" fill="#1e1e24"/>
+          <rect x="355" y="795" width="290" height="36" fill="#1e1e24"/>
+          <rect x="360" y="875" width="120" height="34" fill="#1e1e24"/>
+          <rect x="520" y="875" width="120" height="34" fill="#1e1e24"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "cowboy_suit",
+      name: "Chaleco Vaquero",
+      emoji: "🤠",
+      quote: "¡El sheriff más elegante del Oeste! Puro cuero de primera. 10/10",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M360 515 L640 515 L630 780 L370 780 Z" fill="#e63946"/>
+          <path d="M360 515 L455 515 L455 780 L370 780 Z" fill="#8d5524"/>
+          <path d="M545 515 L640 515 L630 780 L545 780 Z" fill="#8d5524"/>
+          <polygon points="415,595 424,615 445,615 428,628 434,648 415,636 396,648 402,628 385,615 406,615" fill="#ffd23f"/>
+          <path d="M370 780 L630 780 L620 945 L515 945 L500 855 L485 945 L380 945 Z" fill="#1d3557"/>
+        </g>
+      </svg>`
     }
   ],
 
@@ -112,6 +292,33 @@ const CATALOG = {
       </svg>`
     },
     {
+      id: "tiara",
+      name: "Tiara Princesa",
+      emoji: "💎",
+      quote: "¡Diamantes enormes! La tiara más brillante del palacio.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
+          <path d="M360 250 Q500 120 640 250 Q500 220 360 250 Z" fill="#e0fbfc"/>
+          <polygon points="500,125 535,190 500,225 465,190" fill="#ff70a6"/>
+          <circle cx="420" cy="215" r="14" fill="#90e0ef"/>
+          <circle cx="580" cy="215" r="14" fill="#90e0ef"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "mariachi",
+      name: "Sombrero Charro",
+      emoji: "🇲🇽",
+      quote: "¡Ándale! Un sombrero enorme, tremendo, el mejor de Guadalajara.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M375 230 Q500 50 625 230 Z" fill="#1e1e24"/>
+          <path d="M165 215 Q500 320 835 215 Q790 290 500 300 Q210 290 165 215 Z" fill="#d90429"/>
+          <path d="M220 245 Q500 300 780 245" fill="none" stroke="#ffd23f" stroke-width="16" stroke-dasharray="18 14"/>
+        </g>
+      </svg>`
+    },
+    {
       id: "cowboy",
       name: "Vaquero",
       emoji: "🤠",
@@ -121,6 +328,48 @@ const CATALOG = {
           <path d="M360 225 Q395 110 500 140 Q605 110 640 225 Z" fill="#b5651d"/>
           <path d="M235 215 Q500 285 765 215 Q740 275 500 285 Q260 275 235 215 Z" fill="#9c4a1a"/>
           <rect x="368" y="205" width="264" height="24" fill="#ffd23f"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "pirate",
+      name: "Pirata",
+      emoji: "🏴‍☠️",
+      quote: "¡Arrr! El capitán más rico de los siete mares.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M240 245 Q500 60 760 245 Q610 275 500 250 Q390 275 240 245 Z" fill="#2b2d42"/>
+          <circle cx="500" cy="185" r="30" fill="#ffffff"/>
+          <circle cx="489" cy="180" r="6" fill="#1e1e24" stroke="none"/>
+          <circle cx="511" cy="180" r="6" fill="#1e1e24" stroke="none"/>
+          <line x1="455" y1="225" x2="545" y2="200" stroke="#ffffff" stroke-width="10"/>
+          <line x1="455" y1="200" x2="545" y2="225" stroke="#ffffff" stroke-width="10"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "chef",
+      name: "Gorro de Chef",
+      emoji: "👨‍🍳",
+      quote: "¡Cocino las mejores hamburguesas! Michelin me rogó por cinco estrellas.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M365 245 L365 185 Q310 140 365 95 Q425 45 500 85 Q575 45 635 95 Q690 140 635 185 L635 245 Z" fill="#ffffff"/>
+          <rect x="365" y="215" width="270" height="36" fill="#f1f5f9"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "viking",
+      name: "Casco Vikingo",
+      emoji: "⚔️",
+      quote: "¡Valhalla va a ser increíble! Los cuernos más fuertes del norte.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M355 245 Q355 110 500 110 Q645 110 645 245 Z" fill="#94a3b8"/>
+          <path d="M365 205 Q250 180 230 95 Q295 140 375 160 Z" fill="#fef3c7"/>
+          <path d="M635 205 Q750 180 770 95 Q705 140 625 160 Z" fill="#fef3c7"/>
+          <rect x="350" y="220" width="300" height="30" rx="8" fill="#ffd23f"/>
         </g>
       </svg>`
     },
@@ -148,6 +397,59 @@ const CATALOG = {
           <ellipse cx="425" cy="140" rx="18" ry="70" transform="rotate(-14 425 140)" fill="#ffb3c6"/>
           <ellipse cx="575" cy="135" rx="38" ry="105" transform="rotate(14 575 135)" fill="#ffffff"/>
           <ellipse cx="575" cy="140" rx="18" ry="70" transform="rotate(14 575 140)" fill="#ffb3c6"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "halo",
+      name: "Aureola Ángel",
+      emoji: "😇",
+      quote: "¡Soy literalmente un santo! Nadie ha sido más inocente que yo.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="500" cy="135" rx="135" ry="34" fill="none" stroke="#ffd23f" stroke-width="26"/>
+        <ellipse cx="500" cy="135" rx="135" ry="34" fill="none" stroke="#1e1e24" stroke-width="6"/>
+      </svg>`
+    },
+    {
+      id: "jester",
+      name: "Gorro Bufón",
+      emoji: "🃏",
+      quote: "¡El rey de la comedia! Nadie hace reír al público como yo.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M365 245 Q290 120 245 170 Q340 160 450 245 Z" fill="#e63946"/>
+          <path d="M635 245 Q710 120 755 170 Q660 160 550 245 Z" fill="#00b4d8"/>
+          <path d="M435 245 Q500 75 565 245 Z" fill="#8338ec"/>
+          <circle cx="245" cy="170" r="20" fill="#ffd23f"/>
+          <circle cx="755" cy="170" r="20" fill="#ffd23f"/>
+          <circle cx="500" cy="105" r="20" fill="#ffd23f"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "flower_crown",
+      name: "Corona Flores",
+      emoji: "🌸",
+      quote: "¡Paz, amor y ratings altísimos! Coachella me está llamando.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="7">
+          <circle cx="375" cy="235" r="28" fill="#ff70a6"/><circle cx="375" cy="235" r="10" fill="#ffd23f"/>
+          <circle cx="435" cy="215" r="30" fill="#ffd23f"/><circle cx="435" cy="215" r="10" fill="#ff4d6d"/>
+          <circle cx="500" cy="208" r="32" fill="#06d6a0"/><circle cx="500" cy="208" r="11" fill="#ffffff"/>
+          <circle cx="565" cy="215" r="30" fill="#c77dff"/><circle cx="565" cy="215" r="10" fill="#ffd23f"/>
+          <circle cx="625" cy="235" r="28" fill="#ff70a6"/><circle cx="625" cy="235" r="10" fill="#ffd23f"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "tinfoil",
+      name: "Gorro Aluminio",
+      emoji: "🛸",
+      quote: "¡Nadie puede leer mis pensamientos brillantes con esto puesto!",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <polygon points="350,245 485,65 515,65 650,245" fill="#cbd5e1"/>
+          <polyline points="420,240 470,160 520,210 560,145" fill="none" stroke="#94a3b8" stroke-width="8"/>
         </g>
       </svg>`
     },
@@ -188,6 +490,19 @@ const CATALOG = {
       </svg>`
     },
     {
+      id: "heart_glasses",
+      name: "Gafas Corazón",
+      emoji: "😍",
+      quote: "¡Puro amor y glamour! Todo el mundo me adora con estas gafas.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="8" fill="#ff006e">
+          <path d="M440 365 C440 340 400 340 400 365 C400 390 440 410 440 410 C440 410 480 390 480 365 C480 340 440 340 440 365 Z"/>
+          <path d="M560 365 C560 340 520 340 520 365 C520 390 560 410 560 410 C560 410 600 390 600 365 C600 340 560 340 560 365 Z"/>
+          <line x1="480" y1="365" x2="520" y2="365" stroke="#1e1e24" stroke-width="8"/>
+        </g>
+      </svg>`
+    },
+    {
       id: "wings",
       name: "Alas de Hada",
       emoji: "🧚",
@@ -199,6 +514,29 @@ const CATALOG = {
           <path d="M540 600 Q850 380 860 590 Q860 730 570 690 Z" fill="#bde0fe"/>
           <path d="M450 690 Q210 730 230 860 Q320 910 460 750 Z" fill="#ffc8dd"/>
           <path d="M550 690 Q790 730 770 860 Q680 910 540 750 Z" fill="#ffc8dd"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "cape",
+      name: "Capa Roja",
+      emoji: "🦸‍♂️",
+      target: "back",
+      quote: "¡Con esta capa vuelo más rápido que el Air Force One!",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <path d="M350 515 L650 515 L810 1015 Q500 1075 190 1015 Z" fill="#d90429" stroke="#1e1e24" stroke-width="10" stroke-linejoin="round"/>
+      </svg>`
+    },
+    {
+      id: "devil_wings",
+      name: "Alas Diablito",
+      emoji: "😈",
+      target: "back",
+      quote: "¡Un poco travieso, pero siempre cerrando los mejores tratos!",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g fill="#9d0208" stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <path d="M440 590 L165 445 L210 680 Q290 640 345 700 Q395 655 440 680 Z"/>
+          <path d="M560 590 L835 445 L790 680 Q710 640 655 700 Q605 655 560 680 Z"/>
         </g>
       </svg>`
     },
@@ -216,12 +554,37 @@ const CATALOG = {
       </svg>`
     },
     {
+      id: "boa",
+      name: "Boa de Plumas",
+      emoji: "🧣",
+      quote: "¡Fabuloso! Puro glamour de Las Vegas en los hombros.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g fill="#ff70a6" stroke="#1e1e24" stroke-width="8">
+          <circle cx="380" cy="520" r="34"/><circle cx="430" cy="545" r="36"/>
+          <circle cx="500" cy="555" r="38"/><circle cx="570" cy="545" r="36"/>
+          <circle cx="620" cy="520" r="34"/><circle cx="355" cy="585" r="32"/>
+          <circle cx="645" cy="585" r="32"/><circle cx="345" cy="645" r="30"/>
+          <circle cx="655" cy="645" r="30"/>
+        </g>
+      </svg>`
+    },
+    {
       id: "mustache",
       name: "Bigote Villano",
       emoji: "🥸",
       quote: "¡Con este bigote nadie me reconoce en la cumbre!",
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <path d="M500 422 Q455 395 405 425 Q380 440 370 415 Q385 462 435 450 Q475 445 500 436 Q525 445 565 450 Q615 462 630 415 Q620 440 595 425 Q545 395 500 422 Z" fill="#2b2d42" stroke="#1e1e24" stroke-width="6"/>
+      </svg>`
+    },
+    {
+      id: "clown_nose",
+      name: "Nariz Payaso",
+      emoji: "🤡",
+      quote: "¡El show más grande del planeta! ¡Honk, honk!",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="500" cy="395" r="30" fill="#e63946" stroke="#1e1e24" stroke-width="8"/>
+        <circle cx="490" cy="385" r="8" fill="#ffffff"/>
       </svg>`
     },
     {
@@ -235,15 +598,147 @@ const CATALOG = {
           <polygon points="880,550 898,595 945,595 908,625 922,670 880,642 838,670 852,625 815,595 862,595" fill="#ffd23f"/>
         </g>
       </svg>`
+    },
+    {
+      id: "golf",
+      name: "Palo de Golf",
+      emoji: "⛳",
+      quote: "¡Hoyo en uno otra vez! Soy el mejor golfista de la historia.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
+          <line x1="780" y1="815" x2="865" y2="1125" stroke="#94a3b8" stroke-width="14" stroke-linecap="round"/>
+          <path d="M860 1110 L930 1100 Q945 1135 895 1145 L855 1135 Z" fill="#cbd5e1"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "burger",
+      name: "Hamburguesa",
+      emoji: "🍔",
+      quote: "¡Comida de campeones! Nada supera una buena hamburguesa.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="8" stroke-linejoin="round">
+          <path d="M125 785 Q200 715 275 785 Z" fill="#f4a261"/>
+          <rect x="120" y="785" width="160" height="22" rx="8" fill="#06d6a0"/>
+          <rect x="120" y="805" width="160" height="28" rx="10" fill="#6b4226"/>
+          <rect x="125" y="833" width="150" height="26" rx="10" fill="#f4a261"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "purse",
+      name: "Bolso de Lujo",
+      emoji: "👜",
+      quote: "¡Edición limitada! Nadie lleva un bolso con más clase.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
+          <path d="M755 835 Q815 745 875 835" fill="none" stroke="#ffd23f" stroke-width="14"/>
+          <rect x="725" y="835" width="180" height="140" rx="22" fill="#ff006e"/>
+          <rect x="795" y="885" width="40" height="30" rx="6" fill="#ffd23f"/>
+        </g>
+      </svg>`
+    },
+    {
+      id: "money_bag",
+      name: "Bolsa de Dinero",
+      emoji: "💰",
+      quote: "¡Billones y billones! El mejor negocio de todos los tiempos.",
+      svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
+          <path d="M165 780 L235 780 L265 835 Q300 975 200 985 Q100 975 135 835 Z" fill="#e9c46a"/>
+          <line x1="155" y1="815" x2="245" y2="815" stroke="#d90429" stroke-width="14"/>
+          <text x="200" y="935" text-anchor="middle" font-family="Bangers, sans-serif" font-size="82" fill="#2a9d8f">$</text>
+        </g>
+      </svg>`
     }
   ],
 
   bg: [
-    { id: "bg-grid", name: "Cuadrícula", emoji: "📐", canvasBg: "#d9f0ee" },
-    { id: "bg-pink", name: "Pasarela Rosa", emoji: "💖", canvasBg: "#ff99cc" },
-    { id: "bg-stage", name: "Show TV", emoji: "🌟", canvasBg: "#ffbe0b" },
-    { id: "bg-space", name: "Espacio", emoji: "🚀", canvasBg: "#1b0b3b" },
-    { id: "bg-beach", name: "Playa", emoji: "🏖️", canvasBg: "#4cc9f0" }
+    {
+      id: "bg-grid",
+      name: "Cuadrícula",
+      emoji: "📐",
+      canvasBg: "#d9f0ee",
+      cssBg: "linear-gradient(#b4dcd8 1.5px, transparent 1.5px), linear-gradient(90deg, #b4dcd8 1.5px, transparent 1.5px), #d9f0ee",
+      bgSize: "24px 24px"
+    },
+    {
+      id: "bg-pink",
+      name: "Pasarela Rosa",
+      emoji: "💖",
+      canvasBg: "#ff99cc",
+      cssBg: "radial-gradient(circle at 50% 35%, #ffe0f0 0%, #ff8cc6 100%)"
+    },
+    {
+      id: "bg-stage",
+      name: "Show TV",
+      emoji: "🌟",
+      canvasBg: "#ffbe0b",
+      cssBg: "repeating-conic-gradient(from 0deg at 50% 50%, #ffbe0b 0deg 15deg, #fb5607 15deg 30deg)"
+    },
+    {
+      id: "bg-space",
+      name: "Espacio",
+      emoji: "🚀",
+      canvasBg: "#1b0b3b",
+      cssBg: "radial-gradient(circle at 30% 25%, #3a0ca3 0%, #10002b 75%)"
+    },
+    {
+      id: "bg-beach",
+      name: "Playa",
+      emoji: "🏖️",
+      canvasBg: "#4cc9f0",
+      cssBg: "linear-gradient(180deg, #4cc9f0 0%, #90e0ef 58%, #ffd166 58%, #f4a261 100%)"
+    },
+    {
+      id: "bg-gold",
+      name: "Oro Puro",
+      emoji: "🏆",
+      canvasBg: "#ffd23f",
+      cssBg: "radial-gradient(circle at 50% 30%, #fff3b0 0%, #ffd23f 55%, #e09f3e 100%)"
+    },
+    {
+      id: "bg-disco",
+      name: "Discoteca",
+      emoji: "🪩",
+      canvasBg: "#5a189a",
+      cssBg: "radial-gradient(circle at 50% 20%, #ff006e 0%, #8338ec 50%, #10002b 100%)"
+    },
+    {
+      id: "bg-golf",
+      name: "Campo Golf",
+      emoji: "⛳",
+      canvasBg: "#52b788",
+      cssBg: "linear-gradient(180deg, #8ecae6 0%, #8ecae6 55%, #52b788 55%, #2d6a4f 100%)"
+    },
+    {
+      id: "bg-redcarpet",
+      name: "Alfombra Roja",
+      emoji: "🎬",
+      canvasBg: "#9d0208",
+      cssBg: "linear-gradient(180deg, #1e1e24 0%, #370617 58%, #d00000 58%, #9d0208 100%)"
+    },
+    {
+      id: "bg-rainbow",
+      name: "Arcoíris",
+      emoji: "🌈",
+      canvasBg: "#ff70a6",
+      cssBg: "linear-gradient(135deg, #ff595e 0%, #ffca3a 25%, #8ac926 50%, #1982c4 75%, #6a4c93 100%)"
+    },
+    {
+      id: "bg-jail",
+      name: "Rejas",
+      emoji: "⛓️",
+      canvasBg: "#64748b",
+      cssBg: "repeating-linear-gradient(90deg, #334155 0px, #334155 16px, #cbd5e1 16px, #cbd5e1 72px)"
+    },
+    {
+      id: "bg-jungle",
+      name: "Selva",
+      emoji: "🌴",
+      canvasBg: "#2d6a4f",
+      cssBg: "radial-gradient(circle at 50% 40%, #95d5b2 0%, #40916c 55%, #1b4332 100%)"
+    }
   ]
 };
 
@@ -354,8 +849,13 @@ function renderLayerContent(container, item) {
 }
 
 function updateStage(lastSelectedItem) {
-  // Fondo
-  stageCard.className = `stage-card ${state.bg}`;
+  // Fondo dinámico (funciona sin tocar style.css)
+  const bgObj = getItem("bg", state.bg);
+  stageCard.className = "stage-card";
+  if (bgObj) {
+    stageCard.style.background = bgObj.cssBg;
+    stageCard.style.backgroundSize = bgObj.bgSize || "auto";
+  }
 
   // Limpiar capas
   layers.back.innerHTML = "";
@@ -511,9 +1011,14 @@ async function generateExportImage() {
     for (let y = 0; y < H; y += 54) {
       ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
     }
+  } else if (state.bg === "bg-jail") {
+    ctx.fillStyle = "#334155";
+    for (let x = 0; x < W; x += 108) {
+      ctx.fillRect(x, 0, 24, H);
+    }
   }
 
-  // 2. Accesorios traseros (ej. alas)
+  // 2. Accesorios traseros (alas, capa)
   const accItem = getItem("acc", state.acc);
   if (accItem && accItem.target === "back") {
     await drawSvgOrImg(accItem);
