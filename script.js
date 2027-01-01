@@ -32,7 +32,7 @@ const CATALOG = {
       emoji: "👗",
       quote: "¡El vestido rosa más elegante de la historia! Disney me llamó, créeme. 10/10",
       // Ejemplo cuando subas tu imagen:
-      // img: "vestido-princesa.png", x: 50, y: 66, w: 58,
+      img: "vestido-princesa.png", x: 50, y: 66, w: 58,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M375 510 Q500 560 625 510 L610 660 L390 660 Z" fill="#ff70a6"/>
