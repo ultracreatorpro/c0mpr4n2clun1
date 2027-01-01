@@ -1177,13 +1177,3 @@ exportModal.addEventListener("click", (e) => {
 renderItems();
 updateStage(getItem("outfit", "none"));
 
-// Precarga silenciosa de fondos para que cambien al instante
-window.addEventListener("load", () => {
-  CATALOG.bg.forEach((bg) => {
-    if (bg.img) {
-      const preload = new Image();
-      preload.src = bg.img;
-    }
-  });
-});
-
