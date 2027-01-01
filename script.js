@@ -671,7 +671,7 @@ const CATALOG = {
       id: "bg-oval",
       name: "Oficina Oval",
       emoji: "🏛️",
-      img: "oficina-oval.jpeg",
+      img: "oficina-oval.jpg",
       canvasBg: "#f4e4c1"
     },
     // --- Descomenta o copia estas líneas a medida que subas más imágenes a tu carpeta fondos/ ---
@@ -682,7 +682,7 @@ const CATALOG = {
       id: "bg-pink",
       name: "Pasarela Rosa",
       emoji: "💖",
-      img: "fashion.jpeg",
+      img: "fashion.jpg",
       canvasBg: "#ff99cc",
       cssBg: "radial-gradient(circle at 50% 35%, #ffe0f0 0%, #ff8cc6 100%)"
     },
