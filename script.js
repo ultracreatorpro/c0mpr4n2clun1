@@ -973,7 +973,7 @@ function injectSlapUI() {
   const impactFx = document.createElement("div");
   impactFx.id = "slapImpactFx";
   impactFx.className = "slap-impact-fx";
-  impactFx.textContent = "💥 ¡PAF!";
+  impactFx.textContent = "💥";
   stageCard.appendChild(impactFx);
 
   slapBtn.addEventListener("click", triggerSlap);
@@ -1000,7 +1000,7 @@ function triggerSlap() {
   // Destello cómic ¡PAF!
   const impactFx = document.getElementById("slapImpactFx");
   if (impactFx) {
-    const words = ["💥", "💥*, "💥", "💥"];
+    const words = ["💥 ¡PAF!", "💥 ¡ZAS!", "💥 ¡PLAF!", "💥 ¡AUCH!"];
     impactFx.textContent = words[Math.floor(Math.random() * words.length)];
     impactFx.classList.remove("show");
     void impactFx.offsetWidth;
