@@ -2,7 +2,7 @@
 // CONFIGURACIÓN DE TU WEB (Cámbiala a tu gusto)
 // ==========================================
 const CONFIG = {
-  watermark: "VisteATrump.com", // Pon aquí tu dominio o @usuario
+  watermark: "visteatrump.site", // Pon aquí tu dominio o @usuario
   baseImageSrc: "trump-base.png",
   slapImageSrc: "trump-bofetada.png", // Imagen de Trump recibiendo la bofetada
   slapDurationMs: 950 // Tiempo que dura la cara de golpeado (en milisegundos)
