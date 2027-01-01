@@ -653,6 +653,11 @@ const CATALOG = {
     }
   ],
 
+  // ==========================================
+  // FONDOS (Soporta imágenes en "img" y estilos CSS)
+  // Para agregar un fondo nuevo en PNG/JPG, solo pon:
+  // { id: "bg-nuevo", name: "Nombre", emoji: "🔥", img: "fondos/mi-fondo.png", canvasBg: "#d9f0ee" }
+  // ==========================================
   bg: [
     {
       id: "bg-grid",
@@ -662,6 +667,17 @@ const CATALOG = {
       cssBg: "linear-gradient(#b4dcd8 1.5px, transparent 1.5px), linear-gradient(90deg, #b4dcd8 1.5px, transparent 1.5px), #d9f0ee",
       bgSize: "24px 24px"
     },
+    {
+      id: "bg-oval",
+      name: "Oficina Oval",
+      emoji: "🏛️",
+      img: "oficina-oval.jpg",
+      canvasBg: "#f4e4c1"
+    },
+    // --- Descomenta o copia estas líneas a medida que subas más imágenes a tu carpeta fondos/ ---
+    // { id: "bg-playa-pro", name: "Playa Mar-a-Lago", emoji: "🌴", img: "fondos/playa.png", canvasBg: "#4cc9f0" },
+    // { id: "bg-pasarela-pro", name: "Pasarela Moda", emoji: "📸", img: "fondos/pasarela.png", canvasBg: "#ff70a6" },
+    // { id: "bg-marte-pro", name: "Marte", emoji: "🪐", img: "fondos/marte.png", canvasBg: "#9d0208" },
     {
       id: "bg-pink",
       name: "Pasarela Rosa",
@@ -848,14 +864,30 @@ function renderLayerContent(container, item) {
   }
 }
 
-function updateStage(lastSelectedItem) {
-  // Fondo dinámico (funciona sin tocar style.css)
-  const bgObj = getItem("bg", state.bg);
+function applyStageBackground(bgObj) {
   stageCard.className = "stage-card";
-  if (bgObj) {
+  stageCard.style.background = "";
+  stageCard.style.backgroundSize = "";
+  stageCard.style.backgroundPosition = "";
+  stageCard.style.backgroundRepeat = "";
+
+  if (!bgObj) return;
+
+  if (bgObj.img) {
+    stageCard.style.backgroundColor = bgObj.canvasBg || "#d9f0ee";
+    stageCard.style.backgroundImage = `url('${bgObj.img}')`;
+    stageCard.style.backgroundSize = "cover";
+    stageCard.style.backgroundPosition = "center";
+    stageCard.style.backgroundRepeat = "no-repeat";
+  } else {
     stageCard.style.background = bgObj.cssBg;
     stageCard.style.backgroundSize = bgObj.bgSize || "auto";
   }
+}
+
+function updateStage(lastSelectedItem) {
+  // Fondo dinámico (soporta imagen PNG/JPG o CSS)
+  applyStageBackground(getItem("bg", state.bg));
 
   // Limpiar capas
   layers.back.innerHTML = "";
@@ -952,10 +984,27 @@ let lastBlob = null;
 function loadImage(src) {
   return new Promise((resolve, reject) => {
     const img = new Image();
+    img.crossOrigin = "anonymous";
     img.onload = () => resolve(img);
     img.onerror = reject;
     img.src = src;
   });
+}
+
+// Dibuja una imagen cubriendo todo el canvas sin deformarla (efecto CSS cover)
+function drawImageCover(img, W, H) {
+  const imgRatio = img.naturalWidth / img.naturalHeight;
+  const canvasRatio = W / H;
+  let sx = 0, sy = 0, sw = img.naturalWidth, sh = img.naturalHeight;
+
+  if (imgRatio > canvasRatio) {
+    sw = img.naturalHeight * canvasRatio;
+    sx = (img.naturalWidth - sw) / 2;
+  } else {
+    sh = img.naturalWidth / canvasRatio;
+    sy = (img.naturalHeight - sh) / 2;
+  }
+  ctx.drawImage(img, sx, sy, sw, sh, 0, 0, W, H);
 }
 
 async function drawSvgOrImg(item) {
@@ -998,11 +1047,18 @@ async function generateExportImage() {
   const H = canvas.height;
   const bgObj = getItem("bg", state.bg);
 
-  // 1. Fondo
+  // 1. Fondo (imagen PNG/JPG si existe, o color/patrón de respaldo)
   ctx.fillStyle = bgObj ? bgObj.canvasBg : "#d9f0ee";
   ctx.fillRect(0, 0, W, H);
 
-  if (state.bg === "bg-grid") {
+  if (bgObj && bgObj.img) {
+    try {
+      const bgImg = await loadImage(bgObj.img);
+      drawImageCover(bgImg, W, H);
+    } catch (_) {
+      // Si falta el archivo de imagen, conserva el color de respaldo
+    }
+  } else if (state.bg === "bg-grid") {
     ctx.strokeStyle = "#b4dcd8";
     ctx.lineWidth = 3;
     for (let x = 0; x < W; x += 54) {
