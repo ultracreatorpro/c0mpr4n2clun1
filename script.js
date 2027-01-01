@@ -682,7 +682,7 @@ const CATALOG = {
       id: "bg-pink",
       name: "Pasarela Rosa",
       emoji: "💖",
-      img: "pasarela.jpeg",
+      img: "fashion.jpeg",
       canvasBg: "#ff99cc",
       cssBg: "radial-gradient(circle at 50% 35%, #ffe0f0 0%, #ff8cc6 100%)"
     },
