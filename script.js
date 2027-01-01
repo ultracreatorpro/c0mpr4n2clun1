@@ -50,6 +50,7 @@ const CATALOG = {
       name: "Novia de Lujo",
       emoji: "👰",
       quote: "¡La boda del siglo! Nadie luce el blanco mejor que yo, todos lloraron. 10/10",
+      img: "novia.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M375 520 Q435 555 500 520 Q565 555 625 520 L605 680 L395 680 Z" fill="#ffffff"/>
