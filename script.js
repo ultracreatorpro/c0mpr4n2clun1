@@ -97,7 +97,7 @@ const CATALOG = {
       name: "Bikini Tropical",
       emoji: "👙",
       quote: "¡Listo para Mar-a-Lago! El bronceado más envidiado del planeta. 10/10",
-      img: "ropa/bikini.webp", x: 50, y: 50, w: 90,
+      img: "ropa/bikini.webp", x: 50, y: 50, w: 92,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
           <line x1="360" y1="600" x2="640" y2="600" stroke="#ff006e" stroke-width="12"/>
@@ -114,7 +114,7 @@ const CATALOG = {
       name: "Súper Trump",
       emoji: "🦸",
       quote: "¡Voy a construir el mejor traje de superhéroe y los villanos lo van a pagar! 10/10",
-      img: "ropa/super.webp", x: 50, y: 49, w: 88,
+      img: "ropa/super.webp", x: 50, y: 52, w: 89,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 520 L640 520 L625 835 L375 835 Z" fill="#0077b6"/>
