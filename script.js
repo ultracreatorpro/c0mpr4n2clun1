@@ -114,7 +114,7 @@ const CATALOG = {
       name: "Súper Trump",
       emoji: "🦸",
       quote: "¡Voy a construir el mejor traje de superhéroe y los villanos lo van a pagar! 10/10",
-      img: "ropa/super.webp", x: 50, y: 49, w: 86,
+      img: "ropa/super.webp", x: 50, y: 49, w: 88,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 520 L640 520 L625 835 L375 835 Z" fill="#0077b6"/>
