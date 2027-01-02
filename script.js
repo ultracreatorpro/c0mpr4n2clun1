@@ -79,7 +79,7 @@ const CATALOG = {
       name: "Sirena Glam",
       emoji: "🧜",
       quote: "¡Bajo el mar todo es enorme! Las escamas más brillantes del océano. 10/10",
-      img: "ropa/sirena.webp", x: 50, y: 49, w: 86,
+      img: "ropa/sirena.webp", x: 50, y: 49, w: 92,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <ellipse cx="430" cy="595" rx="52" ry="42" fill="#c77dff"/>
@@ -97,6 +97,7 @@ const CATALOG = {
       name: "Bikini Tropical",
       emoji: "👙",
       quote: "¡Listo para Mar-a-Lago! El bronceado más envidiado del planeta. 10/10",
+      img: "ropa/bikini.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
           <line x1="360" y1="600" x2="640" y2="600" stroke="#ff006e" stroke-width="12"/>
@@ -113,6 +114,7 @@ const CATALOG = {
       name: "Súper Trump",
       emoji: "🦸",
       quote: "¡Voy a construir el mejor traje de superhéroe y los villanos lo van a pagar! 10/10",
+      img: "ropa/super.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 520 L640 520 L625 835 L375 835 Z" fill="#0077b6"/>
@@ -154,6 +156,7 @@ const CATALOG = {
       name: "Porrista",
       emoji: "📣",
       quote: "¡Dame una T! ¡Nadie anima una multitud mejor que yo! 10/10",
+      img: "ropa/porrista.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M380 520 L620 520 L605 735 L395 735 Z" fill="#e63946"/>
@@ -170,6 +173,7 @@ const CATALOG = {
       name: "Astronauta",
       emoji: "👩‍🚀",
       quote: "¡Vamos a Marte y será tremendo! La Fuerza Espacial luce increíble. 10/10",
+      img: "ropa/astronauta.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M335 510 L665 510 L660 950 L535 950 L500 845 L465 950 L340 950 Z" fill="#f1f5f9"/>
@@ -186,6 +190,7 @@ const CATALOG = {
       name: "Camisa Hawaiana",
       emoji: "🌺",
       quote: "¡Vacaciones de lujo! Las flores más tropicales que hayas visto. 9.8/10",
+      img: "ropa/hawaiana.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M345 515 L655 515 L645 815 L355 815 Z" fill="#00b4d8"/>
@@ -204,6 +209,7 @@ const CATALOG = {
       name: "Pijama Patitos",
       emoji: "🐤",
       quote: "¡Duermo tremendo, mejor que nadie! Estos patitos son de primera clase. 9.5/10",
+      img: "ropa/patitos.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M350 515 L650 515 L640 940 L520 940 L500 845 L480 940 L360 940 Z" fill="#a2d2ff"/>
@@ -220,6 +226,7 @@ const CATALOG = {
       name: "Túnica Real",
       emoji: "👑",
       quote: "¡Mucha gente dice que debería usar esta túnica todos los días! 10/10",
+      img: "ropa/tunica.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M335 510 L665 510 L700 960 L300 960 Z" fill="#d90429"/>
@@ -237,6 +244,7 @@ const CATALOG = {
       name: "Emperador Romano",
       emoji: "🏛️",
       quote: "¡Julio César era bueno, pero mi toga es mucho más grande! 10/10",
+      img: "ropa/emperador.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M365 515 L635 590 L660 955 L340 955 Z" fill="#ffffff"/>
@@ -250,6 +258,7 @@ const CATALOG = {
       name: "Fiebre Disco",
       emoji: "🕺",
       quote: "¡Nadie baila YMCA con más ritmo que yo! Puro brillo setentero. 10/10",
+      img: "ropa/discoteca.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M355 515 L645 515 L630 820 L370 820 Z" fill="#9b5de5"/>
@@ -264,6 +273,7 @@ const CATALOG = {
       name: "Traje a Rayas",
       emoji: "🦓",
       quote: "¡Las rayas verticales estilizan muchísimo! Fake News dicen otra cosa. 9/10",
+      img: "ropa/prision.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M350 515 L650 515 L640 940 L520 940 L500 845 L480 940 L360 940 Z" fill="#ffffff"/>
@@ -281,6 +291,7 @@ const CATALOG = {
       name: "Chaleco Vaquero",
       emoji: "🤠",
       quote: "¡El sheriff más elegante del Oeste! Puro cuero de primera. 10/10",
+      img: "ropa/chaleco.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 515 L640 515 L630 780 L370 780 Z" fill="#e63946"/>
