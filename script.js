@@ -275,7 +275,7 @@ const CATALOG = {
       name: "Traje de Prisión",
       emoji: "💣",
       quote: "¡Las rayas verticales estilizan muchísimo! Fake News dicen otra cosa. 9/10",
-      img: "ropa/prision.webp", x: 50, y: 49, w: 91,
+      img: "ropa/prision.webp", x: 50, y: 50, w: 91,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M350 515 L650 515 L640 940 L520 940 L500 845 L480 940 L360 940 Z" fill="#ffffff"/>
@@ -293,7 +293,7 @@ const CATALOG = {
       name: "Chaleco Vaquero",
       emoji: "🤠",
       quote: "¡El sheriff más elegante del Oeste! Puro cuero de primera. 10/10",
-      img: "ropa/chaleco.webp", x: 50, y: 49, w: 91,
+      img: "ropa/chaleco.webp", x: 50, y: 50, w: 91,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 515 L640 515 L630 780 L370 780 Z" fill="#e63946"/>
