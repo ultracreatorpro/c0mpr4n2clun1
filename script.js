@@ -344,7 +344,7 @@ const CATALOG = {
       name: "Sombrero Charro",
       emoji: "🇲🇽",
       quote: "¡Ándale! Un sombrero enorme, tremendo, el mejor de Guadalajara.",
-      img: "cabeza/charro.webp", x: 50, y: 38, w: 75,
+      img: "cabeza/charro.webp", x: 50, y: 41, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M375 230 Q500 50 625 230 Z" fill="#1e1e24"/>
@@ -358,7 +358,7 @@ const CATALOG = {
       name: "Vaquero",
       emoji: "🤠",
       quote: "¡Yeehaw! Texas me ama, nadie lleva un sombrero así.",
-      img: "cabeza/vaquero1.webp", x: 50, y: 38, w: 75,
+      img: "cabeza/vaquero1.webp", x: 50, y: 42, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 225 Q395 110 500 140 Q605 110 640 225 Z" fill="#b5651d"/>
@@ -372,7 +372,7 @@ const CATALOG = {
       name: "Pirata",
       emoji: "🏴‍☠️",
       quote: "¡Arrr! El capitán más rico de los siete mares.",
-      img: "cabeza/pirata.webp", x: 50, y: 38, w: 75,
+      img: "cabeza/pirata.webp", x: 50, y: 40, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M240 245 Q500 60 760 245 Q610 275 500 250 Q390 275 240 245 Z" fill="#2b2d42"/>
@@ -446,7 +446,7 @@ const CATALOG = {
       name: "Chavo del 8",
       emoji: "🎱",
       quote: "¡Soy literalmente un santo! Nadie ha sido más inocente que yo.",
-      img: "cabeza/chavo.webp", x: 50, y: 38, w: 75,
+      img: "cabeza/chavo.webp", x: 50, y: 40, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <ellipse cx="500" cy="135" rx="135" ry="34" fill="none" stroke="#ffd23f" stroke-width="26"/>
         <ellipse cx="500" cy="135" rx="135" ry="34" fill="none" stroke="#1e1e24" stroke-width="6"/>
@@ -490,7 +490,7 @@ const CATALOG = {
       name: "Trenzas largas",
       emoji: "💇🏻‍♀️",
       quote: "¡Nadie puede leer mis pensamientos brillantes con esto puesto!",
-      img: "cabeza/trenzas.webp", x: 50, y: 38, w: 75,
+      img: "cabeza/trenzas.webp", x: 50, y: 41, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <polygon points="350,245 485,65 515,65 650,245" fill="#cbd5e1"/>
@@ -503,7 +503,7 @@ const CATALOG = {
       name: "Gorro Fiesta",
       emoji: "🥳",
       quote: "¡Esta fiesta va a ser histórica, la más grande jamás vista!",
-      img: "cabeza/fiesta.webp", x: 50, y: 38, w: 75,
+      img: "cabeza/fiesta.webp", x: 50, y: 34, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <polygon points="410,230 500,60 590,230" fill="#8338ec"/>
