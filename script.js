@@ -158,7 +158,7 @@ const CATALOG = {
       name: "Porrista",
       emoji: "📣",
       quote: "¡Dame una T! ¡Nadie anima una multitud mejor que yo! 10/10",
-      img: "ropa/porrista.webp", x: 50, y: 51, w: 90,
+      img: "ropa/porrista.webp", x: 50, y: 49, w: 92,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M380 520 L620 520 L605 735 L395 735 Z" fill="#e63946"/>
