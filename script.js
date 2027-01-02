@@ -65,7 +65,7 @@ const CATALOG = {
       name: "Bailarina",
       emoji: "🩰",
       quote: "¡Qué flexibilidad! Nadie baila el Lago de los Cisnes mejor que yo. 11/10",
-      img: "ropa/bailarina.webp", x: 50, y: 49, w: 86,
+      img: "ropa/bailarina.webp", x: 50, y: 49, w: 90,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M390 525 L610 525 L595 725 L405 725 Z" fill="#ff5d8f"/>
@@ -79,6 +79,7 @@ const CATALOG = {
       name: "Sirena Glam",
       emoji: "🧜",
       quote: "¡Bajo el mar todo es enorme! Las escamas más brillantes del océano. 10/10",
+      img: "ropa/sirena.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <ellipse cx="430" cy="595" rx="52" ry="42" fill="#c77dff"/>
