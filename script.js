@@ -329,6 +329,7 @@ const CATALOG = {
       name: "Tiara Princesa",
       emoji: "💎",
       quote: "¡Diamantes enormes! La tiara más brillante del palacio.",
+      img: "cabeza/tiara.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
           <path d="M360 250 Q500 120 640 250 Q500 220 360 250 Z" fill="#e0fbfc"/>
@@ -343,6 +344,7 @@ const CATALOG = {
       name: "Sombrero Charro",
       emoji: "🇲🇽",
       quote: "¡Ándale! Un sombrero enorme, tremendo, el mejor de Guadalajara.",
+      img: "cabeza/charro.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M375 230 Q500 50 625 230 Z" fill="#1e1e24"/>
@@ -356,6 +358,7 @@ const CATALOG = {
       name: "Vaquero",
       emoji: "🤠",
       quote: "¡Yeehaw! Texas me ama, nadie lleva un sombrero así.",
+      img: "cabeza/vaquero1.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 225 Q395 110 500 140 Q605 110 640 225 Z" fill="#b5651d"/>
@@ -369,6 +372,7 @@ const CATALOG = {
       name: "Pirata",
       emoji: "🏴‍☠️",
       quote: "¡Arrr! El capitán más rico de los siete mares.",
+      img: "cabeza/pirata.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M240 245 Q500 60 760 245 Q610 275 500 250 Q390 275 240 245 Z" fill="#2b2d42"/>
@@ -385,6 +389,7 @@ const CATALOG = {
       name: "Gorro de Chef",
       emoji: "👨‍🍳",
       quote: "¡Cocino las mejores hamburguesas! Michelin me rogó por cinco estrellas.",
+      img: "cabeza/chef.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M365 245 L365 185 Q310 140 365 95 Q425 45 500 85 Q575 45 635 95 Q690 140 635 185 L635 245 Z" fill="#ffffff"/>
@@ -397,6 +402,7 @@ const CATALOG = {
       name: "Casco Vikingo",
       emoji: "⚔️",
       quote: "¡Valhalla va a ser increíble! Los cuernos más fuertes del norte.",
+      img: "cabeza/vikingo.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M355 245 Q355 110 500 110 Q645 110 645 245 Z" fill="#94a3b8"/>
@@ -411,6 +417,7 @@ const CATALOG = {
       name: "Moño Gigante",
       emoji: "🎀",
       quote: "¡Coqueto, fabuloso y absolutamente enorme! Fake News dirán que es falso.",
+      img: "cabeza/lazo.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M500 195 L340 110 Q310 195 345 265 Z" fill="#ff4d6d"/>
@@ -424,6 +431,7 @@ const CATALOG = {
       name: "Orejas Conejo",
       emoji: "🐰",
       quote: "¡Las orejas más suaves de Pascua! Todos están hablando de ellas.",
+      img: "cabeza/conejo.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <ellipse cx="425" cy="135" rx="38" ry="105" transform="rotate(-14 425 135)" fill="#ffffff"/>
@@ -435,9 +443,10 @@ const CATALOG = {
     },
     {
       id: "halo",
-      name: "Aureola Ángel",
-      emoji: "😇",
+      name: "Chavo del 8",
+      emoji: "🎱",
       quote: "¡Soy literalmente un santo! Nadie ha sido más inocente que yo.",
+      img: "cabeza/chavo.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <ellipse cx="500" cy="135" rx="135" ry="34" fill="none" stroke="#ffd23f" stroke-width="26"/>
         <ellipse cx="500" cy="135" rx="135" ry="34" fill="none" stroke="#1e1e24" stroke-width="6"/>
@@ -448,6 +457,7 @@ const CATALOG = {
       name: "Gorro Bufón",
       emoji: "🃏",
       quote: "¡El rey de la comedia! Nadie hace reír al público como yo.",
+      img: "cabeza/bufon.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M365 245 Q290 120 245 170 Q340 160 450 245 Z" fill="#e63946"/>
@@ -464,6 +474,7 @@ const CATALOG = {
       name: "Corona Flores",
       emoji: "🌸",
       quote: "¡Paz, amor y ratings altísimos! Coachella me está llamando.",
+      img: "cabeza/flores.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="7">
           <circle cx="375" cy="235" r="28" fill="#ff70a6"/><circle cx="375" cy="235" r="10" fill="#ffd23f"/>
@@ -476,9 +487,10 @@ const CATALOG = {
     },
     {
       id: "tinfoil",
-      name: "Gorro Aluminio",
-      emoji: "🛸",
+      name: "Trenzas largas",
+      emoji: "💇🏻‍♀️",
       quote: "¡Nadie puede leer mis pensamientos brillantes con esto puesto!",
+      img: "cabeza/trenzas.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <polygon points="350,245 485,65 515,65 650,245" fill="#cbd5e1"/>
@@ -491,6 +503,7 @@ const CATALOG = {
       name: "Gorro Fiesta",
       emoji: "🥳",
       quote: "¡Esta fiesta va a ser histórica, la más grande jamás vista!",
+      img: "cabeza/fiesta.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <polygon points="410,230 500,60 590,230" fill="#8338ec"/>
