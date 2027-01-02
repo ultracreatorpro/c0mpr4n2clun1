@@ -313,7 +313,7 @@ const CATALOG = {
       name: "Corona de Oro",
       emoji: "👑",
       quote: "¡Oro puro de 24 quilates! La corona más brillante que hayas visto.",
-      img: "cabeza/corona.webp", x: 50, y: 36, w: 70,
+      img: "cabeza/corona.webp", x: 50, y: 38, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <polygon points="365,255 340,125 435,185 500,95 565,185 660,125 635,255" fill="#ffd23f"/>
