@@ -2,7 +2,7 @@
 // CONFIGURACIÓN DE TU WEB (Cámbiala a tu gusto)
 // ==========================================
 const CONFIG = {
-  watermark: "visteatrump.site", // Pon aquí tu dominio o @usuario
+  watermark: "visteatrump.com", // Pon aquí tu dominio o @usuario
   baseImageSrc: "trump-base.webp",
   slapImageSrc: "trump-bofetada.webp", // Imagen de Trump recibiendo la bofetada
   slapDurationMs: 950 // Tiempo que dura la cara de golpeado (en milisegundos)
@@ -10,12 +10,12 @@ const CONFIG = {
 
 // Frases graciosas al recibir una bofetada
 const SLAP_QUOTES = [
-  "¡Auch! ¡Eso fue un golpe ilegal, Fake News!",
+  "¡Auch! ¡Eso fue un golpe ilegal, y me dolió!",
   "¡Tremenda bofetada! ¡Voy a demandar a esa mano!",
   "¡Nadie aguanta una bofetada mejor que yo, créeme!",
   "¡PAF! ¡Eso dolió más que las encuestas!",
   "¡Oye! ¡Cuidado con el peinado, vale millones!",
-  "¡Un golpe terrible, el peor trato de la historia!"
+  "¡Un golpe terrible, pegas como una niña!"
 ];
 
 // ==========================================
