@@ -97,7 +97,7 @@ const CATALOG = {
       name: "Bikini Tropical",
       emoji: "👙",
       quote: "¡Listo para Mar-a-Lago! El bronceado más envidiado del planeta. 10/10",
-      img: "ropa/bikini.webp", x: 50, y: 46, w: 88,
+      img: "ropa/bikini.webp", x: 50, y: 56, w: 88,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
           <line x1="360" y1="600" x2="640" y2="600" stroke="#ff006e" stroke-width="12"/>
