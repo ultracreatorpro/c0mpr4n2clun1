@@ -358,7 +358,7 @@ const CATALOG = {
       name: "Vaquero",
       emoji: "🤠",
       quote: "¡Yeehaw! Texas me ama, nadie lleva un sombrero así.",
-      img: "cabeza/vaquero1.webp", x: 50, y: 42, w: 78,
+      img: "cabeza/vaquero1.webp", x: 50, y: 42, w: 80,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 225 Q395 110 500 140 Q605 110 640 225 Z" fill="#b5651d"/>
@@ -503,7 +503,7 @@ const CATALOG = {
       name: "Gorro Fiesta",
       emoji: "🥳",
       quote: "¡Esta fiesta va a ser histórica, la más grande jamás vista!",
-      img: "cabeza/fiesta.webp", x: 50, y: 30, w: 75,
+      img: "cabeza/fiesta.webp", x: 50, y: 28, w: 75,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <polygon points="410,230 500,60 590,230" fill="#8338ec"/>
