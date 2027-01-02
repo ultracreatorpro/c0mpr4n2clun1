@@ -192,7 +192,7 @@ const CATALOG = {
       name: "Camisa Hawaiana",
       emoji: "🌺",
       quote: "¡Vacaciones de lujo! Las flores más tropicales que hayas visto. 9.8/10",
-      img: "ropa/hawaiana.webp", x: 50, y: 49, w: 86,
+      img: "ropa/hawaiana.webp", x: 50, y: 49, w: 91,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M345 515 L655 515 L645 815 L355 815 Z" fill="#00b4d8"/>
@@ -211,7 +211,7 @@ const CATALOG = {
       name: "Pijama Pollitos",
       emoji: "🐤",
       quote: "¡Duermo tremendo, mejor que nadie! Estos patitos son de primera clase. 9.5/10",
-      img: "ropa/patitos.webp", x: 50, y: 49, w: 86,
+      img: "ropa/patitos.webp", x: 50, y: 49, w: 91,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M350 515 L650 515 L640 940 L520 940 L500 845 L480 940 L360 940 Z" fill="#a2d2ff"/>
@@ -260,7 +260,7 @@ const CATALOG = {
       name: "Fiebre Disco",
       emoji: "🕺",
       quote: "¡Nadie baila YMCA con más ritmo que yo! Puro brillo setentero. 10/10",
-      img: "ropa/discoteca.webp", x: 50, y: 49, w: 86,
+      img: "ropa/discoteca.webp", x: 50, y: 49, w: 91,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M355 515 L645 515 L630 820 L370 820 Z" fill="#9b5de5"/>
@@ -275,7 +275,7 @@ const CATALOG = {
       name: "Traje de Prisión",
       emoji: "💣",
       quote: "¡Las rayas verticales estilizan muchísimo! Fake News dicen otra cosa. 9/10",
-      img: "ropa/prision.webp", x: 50, y: 49, w: 86,
+      img: "ropa/prision.webp", x: 50, y: 49, w: 91,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M350 515 L650 515 L640 940 L520 940 L500 845 L480 940 L360 940 Z" fill="#ffffff"/>
@@ -293,7 +293,7 @@ const CATALOG = {
       name: "Chaleco Vaquero",
       emoji: "🤠",
       quote: "¡El sheriff más elegante del Oeste! Puro cuero de primera. 10/10",
-      img: "ropa/chaleco.webp", x: 50, y: 49, w: 86,
+      img: "ropa/chaleco.webp", x: 50, y: 49, w: 91,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M360 515 L640 515 L630 780 L370 780 Z" fill="#e63946"/>
