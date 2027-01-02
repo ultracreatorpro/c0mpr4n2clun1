@@ -97,7 +97,7 @@ const CATALOG = {
       name: "Bikini Tropical",
       emoji: "👙",
       quote: "¡Listo para Mar-a-Lago! El bronceado más envidiado del planeta. 10/10",
-      img: "ropa/bikini.webp", x: 50, y: 56, w: 88,
+      img: "ropa/bikini.webp", x: 50, y: 52, w: 88,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="9" stroke-linejoin="round">
           <line x1="360" y1="600" x2="640" y2="600" stroke="#ff006e" stroke-width="12"/>
@@ -130,6 +130,7 @@ const CATALOG = {
       name: "Disfraz Hot Dog",
       emoji: "🌭",
       quote: "¡El hot dog más grande y delicioso de Nueva York, garantizado! 10/10",
+      img: "ropa/hot.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <rect x="315" y="490" width="370" height="460" rx="145" fill="#f4a261"/>
@@ -143,6 +144,7 @@ const CATALOG = {
       name: "Disfraz Banana",
       emoji: "🍌",
       quote: "¡Puro potasio de primera clase! Todo el mundo se vuelve loco con este look. 10/10",
+      img: "ropa/banana.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M380 485 Q640 540 655 770 Q640 960 400 995 Q320 820 355 620 Z" fill="#ffe135"/>
