@@ -79,7 +79,7 @@ const CATALOG = {
       name: "Sirena Glam",
       emoji: "🧜",
       quote: "¡Bajo el mar todo es enorme! Las escamas más brillantes del océano. 10/10",
-      img: "ropa/sirena.webp", x: 50, y: 48, w: 96,
+      img: "ropa/sirena.webp", x: 50, y: 49, w: 96,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <ellipse cx="430" cy="595" rx="52" ry="42" fill="#c77dff"/>
