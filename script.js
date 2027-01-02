@@ -158,7 +158,7 @@ const CATALOG = {
       name: "Porrista",
       emoji: "📣",
       quote: "¡Dame una T! ¡Nadie anima una multitud mejor que yo! 10/10",
-      img: "ropa/porrista.webp", x: 50, y: 50, w: 92,
+      img: "ropa/porrista.webp", x: 50, y: 51, w: 92,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M380 520 L620 520 L605 735 L395 735 Z" fill="#e63946"/>
@@ -175,7 +175,7 @@ const CATALOG = {
       name: "Astronauta",
       emoji: "👩‍🚀",
       quote: "¡Vamos a Marte y será tremendo! La Fuerza Espacial luce increíble. 10/10",
-      img: "ropa/astronauta.webp", x: 50, y: 51, w: 86,
+      img: "ropa/astronauta.webp", x: 50, y: 51, w: 92,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#1e1e24" stroke-width="10" stroke-linejoin="round">
           <path d="M335 510 L665 510 L660 950 L535 950 L500 845 L465 950 L340 950 Z" fill="#f1f5f9"/>
