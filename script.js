@@ -208,7 +208,7 @@ const CATALOG = {
     },
     {
       id: "pajama",
-      name: "Pijama Patitos",
+      name: "Pijama Pollitos",
       emoji: "🐤",
       quote: "¡Duermo tremendo, mejor que nadie! Estos patitos son de primera clase. 9.5/10",
       img: "ropa/patitos.webp", x: 50, y: 49, w: 86,
@@ -272,8 +272,8 @@ const CATALOG = {
     },
     {
       id: "prison",
-      name: "Traje a Rayas",
-      emoji: "🦓",
+      name: "Traje de Prisión",
+      emoji: "💣",
       quote: "¡Las rayas verticales estilizan muchísimo! Fake News dicen otra cosa. 9/10",
       img: "ropa/prision.webp", x: 50, y: 49, w: 86,
       svg: `<svg viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
